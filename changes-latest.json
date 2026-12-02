@@ -1,299 +1,381 @@
 {
-  "earlier_run_id": 193,
-  "earlier_started_at": "2026-11-29T16:01:19+00:00",
-  "later_run_id": 194,
-  "later_started_at": "2026-11-30T19:58:28+00:00",
+  "earlier_run_id": 194,
+  "earlier_started_at": "2026-11-30T19:58:28+00:00",
+  "later_run_id": 195,
+  "later_started_at": "2026-12-02T04:02:07+00:00",
   "new_products": [
     {
       "certification_type": "matter",
-      "product_id": 8192,
-      "product_name": "BILRESA dual button",
-      "software_version": 16842754,
-      "timestamp": "2026-11-30T19:58:28+00:00",
-      "vendor_id": 4476,
-      "vendor_name": "IKEA of Sweden"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 363,
+      "product_id": 8864,
       "product_name": null,
-      "software_version": 10007,
-      "timestamp": "2026-11-30T19:58:28+00:00",
-      "vendor_id": 4742,
-      "vendor_name": "CoolKit"
+      "software_version": 1010506,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 4142,
+      "vendor_name": "LG Electronics"
     },
     {
       "certification_type": "matter",
-      "product_id": 364,
+      "product_id": 4152,
       "product_name": null,
-      "software_version": 10007,
-      "timestamp": "2026-11-30T19:58:28+00:00",
-      "vendor_id": 4742,
-      "vendor_name": "CoolKit"
+      "software_version": 16,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 4619,
+      "vendor_name": "HEIMAN"
     },
     {
       "certification_type": "matter",
-      "product_id": 365,
+      "product_id": 4162,
       "product_name": null,
-      "software_version": 10007,
-      "timestamp": "2026-11-30T19:58:28+00:00",
-      "vendor_id": 4742,
-      "vendor_name": "CoolKit"
+      "software_version": 65537,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 4619,
+      "vendor_name": "HEIMAN"
     },
     {
       "certification_type": "matter",
-      "product_id": 366,
-      "product_name": "Smart Door/Window Sensor",
-      "software_version": 10007,
-      "timestamp": "2026-11-30T19:58:28+00:00",
-      "vendor_id": 4742,
-      "vendor_name": "CoolKit"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 367,
+      "product_id": 5624,
       "product_name": null,
-      "software_version": 10007,
-      "timestamp": "2026-11-30T19:58:28+00:00",
-      "vendor_id": 4742,
-      "vendor_name": "CoolKit"
+      "software_version": 1500,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 4701,
+      "vendor_name": "Tuya"
     },
     {
       "certification_type": "matter",
-      "product_id": 368,
+      "product_id": 5644,
       "product_name": null,
-      "software_version": 10007,
-      "timestamp": "2026-11-30T19:58:28+00:00",
-      "vendor_id": 4742,
-      "vendor_name": "CoolKit"
+      "software_version": 1500,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 4701,
+      "vendor_name": "Tuya"
     },
     {
       "certification_type": "matter",
-      "product_id": 6256,
+      "product_id": 5645,
       "product_name": null,
-      "software_version": 1,
-      "timestamp": "2026-11-30T19:58:28+00:00",
-      "vendor_id": 5123,
-      "vendor_name": "Arlec Australia"
+      "software_version": 1500,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 4701,
+      "vendor_name": "Tuya"
     },
     {
       "certification_type": "matter",
-      "product_id": 4099,
-      "product_name": "Smart Plug PW10",
-      "software_version": 1,
-      "timestamp": "2026-11-30T19:58:28+00:00",
-      "vendor_id": 5127,
-      "vendor_name": "ThirdReality"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 5123,
-      "product_name": "Smart Plug TP1",
-      "software_version": 1,
-      "timestamp": "2026-11-30T19:58:28+00:00",
-      "vendor_id": 5127,
-      "vendor_name": "ThirdReality"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 53249,
-      "product_name": "MK1",
-      "software_version": 1000,
-      "timestamp": "2026-11-30T19:58:28+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 53250,
-      "product_name": "MK2",
-      "software_version": 1000,
-      "timestamp": "2026-11-30T19:58:28+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 53251,
-      "product_name": "MK5",
-      "software_version": 1000,
-      "timestamp": "2026-11-30T19:58:28+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 53253,
+      "product_id": 5646,
       "product_name": null,
-      "software_version": 1000,
-      "timestamp": "2026-11-30T19:58:28+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
+      "software_version": 1500,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 4701,
+      "vendor_name": "Tuya"
     },
     {
       "certification_type": "matter",
-      "product_id": 53254,
+      "product_id": 5647,
       "product_name": null,
-      "software_version": 1000,
-      "timestamp": "2026-11-30T19:58:28+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
+      "software_version": 1500,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 4701,
+      "vendor_name": "Tuya"
     },
     {
       "certification_type": "matter",
-      "product_id": 53255,
+      "product_id": 5648,
       "product_name": null,
-      "software_version": 1000,
-      "timestamp": "2026-11-30T19:58:28+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
+      "software_version": 1500,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 4701,
+      "vendor_name": "Tuya"
     },
     {
       "certification_type": "matter",
-      "product_id": 53256,
+      "product_id": 5649,
       "product_name": null,
-      "software_version": 1000,
-      "timestamp": "2026-11-30T19:58:28+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
+      "software_version": 1500,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 4701,
+      "vendor_name": "Tuya"
     },
     {
       "certification_type": "matter",
-      "product_id": 53257,
-      "product_name": "K1",
-      "software_version": 1000,
-      "timestamp": "2026-11-30T19:58:28+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 53258,
-      "product_name": "K2",
-      "software_version": 1000,
-      "timestamp": "2026-11-30T19:58:28+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 53259,
-      "product_name": "K3",
-      "software_version": 1000,
-      "timestamp": "2026-11-30T19:58:28+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 53260,
+      "product_id": 5650,
       "product_name": null,
-      "software_version": 1000,
-      "timestamp": "2026-11-30T19:58:28+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
+      "software_version": 1500,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 4701,
+      "vendor_name": "Tuya"
     },
     {
       "certification_type": "matter",
-      "product_id": 53261,
+      "product_id": 5651,
       "product_name": null,
-      "software_version": 1000,
-      "timestamp": "2026-11-30T19:58:28+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
+      "software_version": 1500,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 4701,
+      "vendor_name": "Tuya"
     },
     {
       "certification_type": "matter",
-      "product_id": 53262,
+      "product_id": 6176,
       "product_name": null,
-      "software_version": 1000,
-      "timestamp": "2026-11-30T19:58:28+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
+      "software_version": 1500,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 4701,
+      "vendor_name": "Tuya"
     },
     {
       "certification_type": "matter",
-      "product_id": 53263,
+      "product_id": 6177,
       "product_name": null,
-      "software_version": 1000,
-      "timestamp": "2026-11-30T19:58:28+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
+      "software_version": 1500,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 4701,
+      "vendor_name": "Tuya"
     },
     {
       "certification_type": "matter",
-      "product_id": 53264,
+      "product_id": 6178,
       "product_name": null,
-      "software_version": 1000,
-      "timestamp": "2026-11-30T19:58:28+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
+      "software_version": 1500,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 4701,
+      "vendor_name": "Tuya"
     },
     {
       "certification_type": "matter",
-      "product_id": 53265,
+      "product_id": 6179,
       "product_name": null,
-      "software_version": 1000,
-      "timestamp": "2026-11-30T19:58:28+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
+      "software_version": 1500,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 4701,
+      "vendor_name": "Tuya"
     },
     {
       "certification_type": "matter",
-      "product_id": 53266,
+      "product_id": 6180,
       "product_name": null,
-      "software_version": 1000,
-      "timestamp": "2026-11-30T19:58:28+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
+      "software_version": 1500,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 4701,
+      "vendor_name": "Tuya"
     },
     {
       "certification_type": "matter",
-      "product_id": 53267,
+      "product_id": 6181,
       "product_name": null,
-      "software_version": 1000,
-      "timestamp": "2026-11-30T19:58:28+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
+      "software_version": 1500,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 4701,
+      "vendor_name": "Tuya"
     },
     {
       "certification_type": "matter",
-      "product_id": 53268,
+      "product_id": 41,
       "product_name": null,
-      "software_version": 1000,
-      "timestamp": "2026-11-30T19:58:28+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
+      "software_version": 100010100,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 5125,
+      "vendor_name": "Ecovacs"
     },
     {
       "certification_type": "matter",
-      "product_id": 53269,
+      "product_id": 44,
       "product_name": null,
-      "software_version": 1000,
-      "timestamp": "2026-11-30T19:58:28+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
+      "software_version": 100010100,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 5125,
+      "vendor_name": "Ecovacs"
     },
     {
       "certification_type": "matter",
-      "product_id": 53270,
+      "product_id": 45,
       "product_name": null,
-      "software_version": 1000,
-      "timestamp": "2026-11-30T19:58:28+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
+      "software_version": 100010100,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 5125,
+      "vendor_name": "Ecovacs"
     },
     {
       "certification_type": "matter",
-      "product_id": 32903,
-      "product_name": "HunterSMART Ceiling Fan and Dimmable Light",
+      "product_id": 46,
+      "product_name": null,
+      "software_version": 100010100,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 5125,
+      "vendor_name": "Ecovacs"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 48,
+      "product_name": null,
+      "software_version": 100010100,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 5125,
+      "vendor_name": "Ecovacs"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 49,
+      "product_name": null,
+      "software_version": 100010100,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 5125,
+      "vendor_name": "Ecovacs"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 50,
+      "product_name": null,
+      "software_version": 100010100,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 5125,
+      "vendor_name": "Ecovacs"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 6168,
+      "product_name": null,
+      "software_version": 16973889,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 5264,
+      "vendor_name": "Shelly"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 6176,
+      "product_name": null,
+      "software_version": 16973889,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 5264,
+      "vendor_name": "Shelly"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 6183,
+      "product_name": null,
+      "software_version": 16973889,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 5264,
+      "vendor_name": "Shelly"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 6184,
+      "product_name": null,
+      "software_version": 16973889,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 5264,
+      "vendor_name": "Shelly"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 4370,
+      "product_name": null,
+      "software_version": 16777728,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 5410,
+      "vendor_name": "Zimi"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 32902,
+      "product_name": "HunterSMART Ceiling Fan and Light",
       "software_version": 129,
-      "timestamp": "2026-11-30T19:58:28+00:00",
+      "timestamp": "2026-12-02T04:02:07+00:00",
       "vendor_id": 5543,
       "vendor_name": "Hunter Fan Co"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 12309,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 5560,
+      "vendor_name": "PERGOLUX International GmbH"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 12533,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 5560,
+      "vendor_name": "PERGOLUX International GmbH"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 16437,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 5560,
+      "vendor_name": "PERGOLUX International GmbH"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 65041,
+      "product_name": null,
+      "software_version": 10040000,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 5610,
+      "vendor_name": "Shenzhen Fugetek Technologies LTD"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 35204,
+      "product_name": "BboxTV-4B",
+      "software_version": 1,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 5621,
+      "vendor_name": "Bouygues Telecom"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 4122,
+      "product_name": "Theta 1CH Smart Switch",
+      "software_version": 1,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 5683,
+      "vendor_name": "Theta Tech Pty Ltd"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 4138,
+      "product_name": "Theta 2CH Smart Switch",
+      "software_version": 1,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 5683,
+      "vendor_name": "Theta Tech Pty Ltd"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 4154,
+      "product_name": "Theta 3CH Smart Switch",
+      "software_version": 1,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 5683,
+      "vendor_name": "Theta Tech Pty Ltd"
     }
   ],
-  "new_vendors": [],
+  "new_vendors": [
+    {
+      "certification_type": null,
+      "product_id": null,
+      "product_name": null,
+      "software_version": null,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 5900,
+      "vendor_name": "Electrical Code Academy, Inc."
+    },
+    {
+      "certification_type": null,
+      "product_id": null,
+      "product_name": null,
+      "software_version": null,
+      "timestamp": "2026-12-02T04:02:07+00:00",
+      "vendor_id": 5901,
+      "vendor_name": "Acoustmax International Limited"
+    }
+  ],
   "stale_vendors": [],
   "updated_products": []
 }

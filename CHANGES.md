@@ -1,50 +1,53 @@
 # matter-db sync diff
 
-Comparing **run 193** (`2026-11-29T16:01:19+00:00`) to **run 194** (`2026-11-30T19:58:28+00:00`).
+Comparing **run 194** (`2026-11-30T19:58:28+00:00`) to **run 195** (`2026-12-02T04:02:07+00:00`).
 
-**Summary:** +32 products, ~0 updated, +0 vendors, ~0 stale
+**Summary:** +39 products, ~0 updated, +2 vendors, ~0 stale
 
 | change | count |
 |---|---:|
-| new products | 32 |
+| new products | 39 |
 | updated products | 0 |
-| new vendors | 0 |
+| new vendors | 2 |
 | stale vendors | 0 |
 
-## New products (32)
+## New products (39)
 
 | vendor | product | sw_version | cert_type | timestamp |
 |---|---|---:|---|---|
-| IKEA of Sweden | BILRESA dual button | 16842754 | matter | 2026-11-30T19:58:28+00:00 |
-| CoolKit | 4742/363 | 10007 | matter | 2026-11-30T19:58:28+00:00 |
-| CoolKit | 4742/364 | 10007 | matter | 2026-11-30T19:58:28+00:00 |
-| CoolKit | 4742/365 | 10007 | matter | 2026-11-30T19:58:28+00:00 |
-| CoolKit | Smart Door/Window Sensor | 10007 | matter | 2026-11-30T19:58:28+00:00 |
-| CoolKit | 4742/367 | 10007 | matter | 2026-11-30T19:58:28+00:00 |
-| CoolKit | 4742/368 | 10007 | matter | 2026-11-30T19:58:28+00:00 |
-| Arlec Australia | 5123/6256 | 1 | matter | 2026-11-30T19:58:28+00:00 |
-| ThirdReality | Smart Plug PW10 | 1 | matter | 2026-11-30T19:58:28+00:00 |
-| ThirdReality | Smart Plug TP1 | 1 | matter | 2026-11-30T19:58:28+00:00 |
-| Ltech | MK1 | 1000 | matter | 2026-11-30T19:58:28+00:00 |
-| Ltech | MK2 | 1000 | matter | 2026-11-30T19:58:28+00:00 |
-| Ltech | MK5 | 1000 | matter | 2026-11-30T19:58:28+00:00 |
-| Ltech | 5535/53253 | 1000 | matter | 2026-11-30T19:58:28+00:00 |
-| Ltech | 5535/53254 | 1000 | matter | 2026-11-30T19:58:28+00:00 |
-| Ltech | 5535/53255 | 1000 | matter | 2026-11-30T19:58:28+00:00 |
-| Ltech | 5535/53256 | 1000 | matter | 2026-11-30T19:58:28+00:00 |
-| Ltech | K1 | 1000 | matter | 2026-11-30T19:58:28+00:00 |
-| Ltech | K2 | 1000 | matter | 2026-11-30T19:58:28+00:00 |
-| Ltech | K3 | 1000 | matter | 2026-11-30T19:58:28+00:00 |
+| LG Electronics | 4142/8864 | 1010506 | matter | 2026-12-02T04:02:07+00:00 |
+| HEIMAN | 4619/4152 | 16 | matter | 2026-12-02T04:02:07+00:00 |
+| HEIMAN | 4619/4162 | 65537 | matter | 2026-12-02T04:02:07+00:00 |
+| Tuya | 4701/5624 | 1500 | matter | 2026-12-02T04:02:07+00:00 |
+| Tuya | 4701/5644 | 1500 | matter | 2026-12-02T04:02:07+00:00 |
+| Tuya | 4701/5645 | 1500 | matter | 2026-12-02T04:02:07+00:00 |
+| Tuya | 4701/5646 | 1500 | matter | 2026-12-02T04:02:07+00:00 |
+| Tuya | 4701/5647 | 1500 | matter | 2026-12-02T04:02:07+00:00 |
+| Tuya | 4701/5648 | 1500 | matter | 2026-12-02T04:02:07+00:00 |
+| Tuya | 4701/5649 | 1500 | matter | 2026-12-02T04:02:07+00:00 |
+| Tuya | 4701/5650 | 1500 | matter | 2026-12-02T04:02:07+00:00 |
+| Tuya | 4701/5651 | 1500 | matter | 2026-12-02T04:02:07+00:00 |
+| Tuya | 4701/6176 | 1500 | matter | 2026-12-02T04:02:07+00:00 |
+| Tuya | 4701/6177 | 1500 | matter | 2026-12-02T04:02:07+00:00 |
+| Tuya | 4701/6178 | 1500 | matter | 2026-12-02T04:02:07+00:00 |
+| Tuya | 4701/6179 | 1500 | matter | 2026-12-02T04:02:07+00:00 |
+| Tuya | 4701/6180 | 1500 | matter | 2026-12-02T04:02:07+00:00 |
+| Tuya | 4701/6181 | 1500 | matter | 2026-12-02T04:02:07+00:00 |
+| Ecovacs | 5125/41 | 100010100 | matter | 2026-12-02T04:02:07+00:00 |
+| Ecovacs | 5125/44 | 100010100 | matter | 2026-12-02T04:02:07+00:00 |
 
-_…and 12 more (showing first 20)._
+_…and 19 more (showing first 20)._
 
 ## Updated products (0)
 
 _None._
 
-## New vendors (0)
+## New vendors (2)
 
-_None._
+| vendor_id | vendor | timestamp |
+|---:|---|---|
+| 5900 | Electrical Code Academy, Inc. | 2026-12-02T04:02:07+00:00 |
+| 5901 | Acoustmax International Limited | 2026-12-02T04:02:07+00:00 |
 
 ## Stale vendors (0)
 
