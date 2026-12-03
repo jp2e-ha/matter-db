@@ -1,359 +1,233 @@
 {
-  "earlier_run_id": 194,
-  "earlier_started_at": "2026-11-30T19:58:28+00:00",
-  "later_run_id": 195,
-  "later_started_at": "2026-12-02T04:02:07+00:00",
+  "earlier_run_id": 195,
+  "earlier_started_at": "2026-12-02T04:02:07+00:00",
+  "later_run_id": 196,
+  "later_started_at": "2026-12-03T08:43:57+00:00",
   "new_products": [
     {
       "certification_type": "matter",
-      "product_id": 8864,
+      "product_id": 10,
       "product_name": null,
-      "software_version": 1010506,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 4142,
-      "vendor_name": "LG Electronics"
+      "software_version": 10008,
+      "timestamp": "2026-12-03T08:43:57+00:00",
+      "vendor_id": 4129,
+      "vendor_name": "Legrand Group"
     },
     {
       "certification_type": "matter",
-      "product_id": 4152,
+      "product_id": 11,
       "product_name": null,
-      "software_version": 16,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 4619,
-      "vendor_name": "HEIMAN"
+      "software_version": 10008,
+      "timestamp": "2026-12-03T08:43:57+00:00",
+      "vendor_id": 4129,
+      "vendor_name": "Legrand Group"
     },
     {
       "certification_type": "matter",
-      "product_id": 4162,
+      "product_id": 12,
       "product_name": null,
-      "software_version": 65537,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 4619,
-      "vendor_name": "HEIMAN"
+      "software_version": 10008,
+      "timestamp": "2026-12-03T08:43:57+00:00",
+      "vendor_id": 4129,
+      "vendor_name": "Legrand Group"
     },
     {
       "certification_type": "matter",
-      "product_id": 5624,
+      "product_id": 13,
       "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 4701,
-      "vendor_name": "Tuya"
+      "software_version": 10008,
+      "timestamp": "2026-12-03T08:43:57+00:00",
+      "vendor_id": 4129,
+      "vendor_name": "Legrand Group"
     },
     {
       "certification_type": "matter",
-      "product_id": 5644,
+      "product_id": 14,
       "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 4701,
-      "vendor_name": "Tuya"
+      "software_version": 10008,
+      "timestamp": "2026-12-03T08:43:57+00:00",
+      "vendor_id": 4129,
+      "vendor_name": "Legrand Group"
     },
     {
       "certification_type": "matter",
-      "product_id": 5645,
+      "product_id": 15,
       "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 4701,
-      "vendor_name": "Tuya"
+      "software_version": 10008,
+      "timestamp": "2026-12-03T08:43:57+00:00",
+      "vendor_id": 4129,
+      "vendor_name": "Legrand Group"
     },
     {
       "certification_type": "matter",
-      "product_id": 5646,
+      "product_id": 16,
       "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 4701,
-      "vendor_name": "Tuya"
+      "software_version": 10008,
+      "timestamp": "2026-12-03T08:43:57+00:00",
+      "vendor_id": 4129,
+      "vendor_name": "Legrand Group"
     },
     {
       "certification_type": "matter",
-      "product_id": 5647,
+      "product_id": 17,
       "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 4701,
-      "vendor_name": "Tuya"
+      "software_version": 10008,
+      "timestamp": "2026-12-03T08:43:57+00:00",
+      "vendor_id": 4129,
+      "vendor_name": "Legrand Group"
     },
     {
       "certification_type": "matter",
-      "product_id": 5648,
+      "product_id": 18,
       "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 4701,
-      "vendor_name": "Tuya"
+      "software_version": 10008,
+      "timestamp": "2026-12-03T08:43:57+00:00",
+      "vendor_id": 4129,
+      "vendor_name": "Legrand Group"
     },
     {
       "certification_type": "matter",
-      "product_id": 5649,
+      "product_id": 19,
       "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 4701,
-      "vendor_name": "Tuya"
+      "software_version": 10008,
+      "timestamp": "2026-12-03T08:43:57+00:00",
+      "vendor_id": 4129,
+      "vendor_name": "Legrand Group"
     },
     {
       "certification_type": "matter",
-      "product_id": 5650,
-      "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 4701,
-      "vendor_name": "Tuya"
+      "product_id": 532,
+      "product_name": "Smart Plug",
+      "software_version": 791014800,
+      "timestamp": "2026-12-03T08:43:57+00:00",
+      "vendor_id": 4631,
+      "vendor_name": "Alexa Elements"
     },
     {
       "certification_type": "matter",
-      "product_id": 5651,
-      "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 4701,
-      "vendor_name": "Tuya"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 6176,
-      "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 4701,
-      "vendor_name": "Tuya"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 6177,
-      "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 4701,
-      "vendor_name": "Tuya"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 6178,
-      "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 4701,
-      "vendor_name": "Tuya"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 6179,
-      "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 4701,
-      "vendor_name": "Tuya"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 6180,
-      "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 4701,
-      "vendor_name": "Tuya"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 6181,
-      "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 4701,
-      "vendor_name": "Tuya"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 41,
+      "product_id": 52,
       "product_name": null,
       "software_version": 100010100,
-      "timestamp": "2026-12-02T04:02:07+00:00",
+      "timestamp": "2026-12-03T08:43:57+00:00",
       "vendor_id": 5125,
       "vendor_name": "Ecovacs"
     },
     {
       "certification_type": "matter",
-      "product_id": 44,
+      "product_id": 53,
       "product_name": null,
       "software_version": 100010100,
-      "timestamp": "2026-12-02T04:02:07+00:00",
+      "timestamp": "2026-12-03T08:43:57+00:00",
       "vendor_id": 5125,
       "vendor_name": "Ecovacs"
     },
     {
       "certification_type": "matter",
-      "product_id": 45,
+      "product_id": 378,
       "product_name": null,
-      "software_version": 100010100,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 5125,
-      "vendor_name": "Ecovacs"
+      "software_version": 262344,
+      "timestamp": "2026-12-03T08:43:57+00:00",
+      "vendor_id": 5155,
+      "vendor_name": "Feit Electric"
     },
     {
       "certification_type": "matter",
-      "product_id": 46,
+      "product_id": 379,
       "product_name": null,
-      "software_version": 100010100,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 5125,
-      "vendor_name": "Ecovacs"
+      "software_version": 262344,
+      "timestamp": "2026-12-03T08:43:57+00:00",
+      "vendor_id": 5155,
+      "vendor_name": "Feit Electric"
     },
     {
       "certification_type": "matter",
-      "product_id": 48,
+      "product_id": 380,
       "product_name": null,
-      "software_version": 100010100,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 5125,
-      "vendor_name": "Ecovacs"
+      "software_version": 262344,
+      "timestamp": "2026-12-03T08:43:57+00:00",
+      "vendor_id": 5155,
+      "vendor_name": "Feit Electric"
     },
     {
       "certification_type": "matter",
-      "product_id": 49,
+      "product_id": 381,
       "product_name": null,
-      "software_version": 100010100,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 5125,
-      "vendor_name": "Ecovacs"
+      "software_version": 262344,
+      "timestamp": "2026-12-03T08:43:57+00:00",
+      "vendor_id": 5155,
+      "vendor_name": "Feit Electric"
     },
     {
       "certification_type": "matter",
-      "product_id": 50,
+      "product_id": 382,
       "product_name": null,
-      "software_version": 100010100,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 5125,
-      "vendor_name": "Ecovacs"
+      "software_version": 262344,
+      "timestamp": "2026-12-03T08:43:57+00:00",
+      "vendor_id": 5155,
+      "vendor_name": "Feit Electric"
     },
     {
       "certification_type": "matter",
-      "product_id": 6168,
+      "product_id": 383,
       "product_name": null,
-      "software_version": 16973889,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 5264,
-      "vendor_name": "Shelly"
+      "software_version": 262344,
+      "timestamp": "2026-12-03T08:43:57+00:00",
+      "vendor_id": 5155,
+      "vendor_name": "Feit Electric"
     },
     {
       "certification_type": "matter",
-      "product_id": 6176,
+      "product_id": 384,
       "product_name": null,
-      "software_version": 16973889,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 5264,
-      "vendor_name": "Shelly"
+      "software_version": 262344,
+      "timestamp": "2026-12-03T08:43:57+00:00",
+      "vendor_id": 5155,
+      "vendor_name": "Feit Electric"
     },
     {
       "certification_type": "matter",
-      "product_id": 6183,
+      "product_id": 385,
       "product_name": null,
-      "software_version": 16973889,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 5264,
-      "vendor_name": "Shelly"
+      "software_version": 262344,
+      "timestamp": "2026-12-03T08:43:57+00:00",
+      "vendor_id": 5155,
+      "vendor_name": "Feit Electric"
     },
     {
       "certification_type": "matter",
-      "product_id": 6184,
+      "product_id": 386,
       "product_name": null,
-      "software_version": 16973889,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 5264,
-      "vendor_name": "Shelly"
+      "software_version": 262344,
+      "timestamp": "2026-12-03T08:43:57+00:00",
+      "vendor_id": 5155,
+      "vendor_name": "Feit Electric"
     },
     {
       "certification_type": "matter",
-      "product_id": 4370,
+      "product_id": 387,
       "product_name": null,
-      "software_version": 16777728,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 5410,
-      "vendor_name": "Zimi"
+      "software_version": 262344,
+      "timestamp": "2026-12-03T08:43:57+00:00",
+      "vendor_id": 5155,
+      "vendor_name": "Feit Electric"
     },
     {
       "certification_type": "matter",
-      "product_id": 32902,
-      "product_name": "HunterSMART Ceiling Fan and Light",
-      "software_version": 129,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 5543,
-      "vendor_name": "Hunter Fan Co"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 12309,
+      "product_id": 21,
       "product_name": null,
-      "software_version": 1,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 5560,
-      "vendor_name": "PERGOLUX International GmbH"
+      "software_version": 100001,
+      "timestamp": "2026-12-03T08:43:57+00:00",
+      "vendor_id": 5247,
+      "vendor_name": "Xthings Inc."
     },
     {
       "certification_type": "matter",
-      "product_id": 12533,
+      "product_id": 41471,
       "product_name": null,
-      "software_version": 1,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 5560,
-      "vendor_name": "PERGOLUX International GmbH"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 16437,
-      "product_name": null,
-      "software_version": 1,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 5560,
-      "vendor_name": "PERGOLUX International GmbH"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 65041,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 5610,
-      "vendor_name": "Shenzhen Fugetek Technologies LTD"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 35204,
-      "product_name": "BboxTV-4B",
-      "software_version": 1,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 5621,
-      "vendor_name": "Bouygues Telecom"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4122,
-      "product_name": "Theta 1CH Smart Switch",
-      "software_version": 1,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 5683,
-      "vendor_name": "Theta Tech Pty Ltd"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4138,
-      "product_name": "Theta 2CH Smart Switch",
-      "software_version": 1,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 5683,
-      "vendor_name": "Theta Tech Pty Ltd"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4154,
-      "product_name": "Theta 3CH Smart Switch",
-      "software_version": 1,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 5683,
-      "vendor_name": "Theta Tech Pty Ltd"
+      "software_version": 262208,
+      "timestamp": "2026-12-03T08:43:57+00:00",
+      "vendor_id": 5593,
+      "vendor_name": "Global Link Distribution, Corp."
     }
   ],
   "new_vendors": [
@@ -362,18 +236,54 @@
       "product_id": null,
       "product_name": null,
       "software_version": null,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 5900,
-      "vendor_name": "Electrical Code Academy, Inc."
+      "timestamp": "2026-12-03T08:43:57+00:00",
+      "vendor_id": 5902,
+      "vendor_name": "Span.IO, Inc."
     },
     {
       "certification_type": null,
       "product_id": null,
       "product_name": null,
       "software_version": null,
-      "timestamp": "2026-12-02T04:02:07+00:00",
-      "vendor_id": 5901,
-      "vendor_name": "Acoustmax International Limited"
+      "timestamp": "2026-12-03T08:43:57+00:00",
+      "vendor_id": 5903,
+      "vendor_name": "GD Technology Co., Ltd."
+    },
+    {
+      "certification_type": null,
+      "product_id": null,
+      "product_name": null,
+      "software_version": null,
+      "timestamp": "2026-12-03T08:43:57+00:00",
+      "vendor_id": 5904,
+      "vendor_name": "SAF Tehnika A/S"
+    },
+    {
+      "certification_type": null,
+      "product_id": null,
+      "product_name": null,
+      "software_version": null,
+      "timestamp": "2026-12-03T08:43:57+00:00",
+      "vendor_id": 5905,
+      "vendor_name": "Hangzhou MVAVA Technology Co., Ltd."
+    },
+    {
+      "certification_type": null,
+      "product_id": null,
+      "product_name": null,
+      "software_version": null,
+      "timestamp": "2026-12-03T08:43:57+00:00",
+      "vendor_id": 5906,
+      "vendor_name": "SUMI Technology Co., Ltd."
+    },
+    {
+      "certification_type": null,
+      "product_id": null,
+      "product_name": null,
+      "software_version": null,
+      "timestamp": "2026-12-03T08:43:57+00:00",
+      "vendor_id": 5907,
+      "vendor_name": "Schuss Home Electronic GmbH"
     }
   ],
   "stale_vendors": [],
