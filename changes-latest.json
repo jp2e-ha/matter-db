@@ -1,233 +1,2132 @@
 {
-  "earlier_run_id": 195,
-  "earlier_started_at": "2026-12-02T04:02:07+00:00",
-  "later_run_id": 196,
-  "later_started_at": "2026-12-03T08:43:57+00:00",
+  "earlier_run_id": 196,
+  "earlier_started_at": "2026-12-03T08:43:57+00:00",
+  "later_run_id": 197,
+  "later_started_at": "2026-12-04T15:41:34+00:00",
   "new_products": [
     {
       "certification_type": "matter",
-      "product_id": 10,
-      "product_name": null,
-      "software_version": 10008,
-      "timestamp": "2026-12-03T08:43:57+00:00",
-      "vendor_id": 4129,
-      "vendor_name": "Legrand Group"
+      "product_id": 2193,
+      "product_name": "SMART WIFI MAT WALL SWITCH 2G",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
     },
     {
       "certification_type": "matter",
-      "product_id": 11,
-      "product_name": null,
-      "software_version": 10008,
-      "timestamp": "2026-12-03T08:43:57+00:00",
-      "vendor_id": 4129,
-      "vendor_name": "Legrand Group"
+      "product_id": 2194,
+      "product_name": "SMART WIFI MAT WALL SWITCH 1G",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
     },
     {
       "certification_type": "matter",
-      "product_id": 12,
-      "product_name": null,
-      "software_version": 10008,
-      "timestamp": "2026-12-03T08:43:57+00:00",
-      "vendor_id": 4129,
-      "vendor_name": "Legrand Group"
+      "product_id": 2350,
+      "product_name": "SMART MAT FLOORCORN140 MGC BK",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
     },
     {
       "certification_type": "matter",
-      "product_id": 13,
-      "product_name": null,
-      "software_version": 10008,
-      "timestamp": "2026-12-03T08:43:57+00:00",
-      "vendor_id": 4129,
-      "vendor_name": "Legrand Group"
+      "product_id": 2351,
+      "product_name": "SMART MAT FLOORCORN200 MGC BK",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
     },
     {
       "certification_type": "matter",
-      "product_id": 14,
-      "product_name": null,
-      "software_version": 10008,
-      "timestamp": "2026-12-03T08:43:57+00:00",
-      "vendor_id": 4129,
-      "vendor_name": "Legrand Group"
+      "product_id": 2352,
+      "product_name": "SMART MAT FLOORCORN140 MGC WT",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
     },
     {
       "certification_type": "matter",
-      "product_id": 15,
-      "product_name": null,
-      "software_version": 10008,
-      "timestamp": "2026-12-03T08:43:57+00:00",
-      "vendor_id": 4129,
-      "vendor_name": "Legrand Group"
+      "product_id": 2353,
+      "product_name": "SMART MAT FLOORCORN200 MGC WT",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
     },
     {
       "certification_type": "matter",
-      "product_id": 16,
-      "product_name": null,
-      "software_version": 10008,
-      "timestamp": "2026-12-03T08:43:57+00:00",
-      "vendor_id": 4129,
-      "vendor_name": "Legrand Group"
+      "product_id": 2514,
+      "product_name": "SMART MAT ORBIS DL 200 TW WT",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
     },
     {
       "certification_type": "matter",
-      "product_id": 17,
-      "product_name": null,
-      "software_version": 10008,
-      "timestamp": "2026-12-03T08:43:57+00:00",
-      "vendor_id": 4129,
-      "vendor_name": "Legrand Group"
+      "product_id": 2518,
+      "product_name": "SMART MAT ORBIS DL 400 TW WT",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
     },
     {
       "certification_type": "matter",
-      "product_id": 18,
-      "product_name": null,
-      "software_version": 10008,
-      "timestamp": "2026-12-03T08:43:57+00:00",
-      "vendor_id": 4129,
-      "vendor_name": "Legrand Group"
+      "product_id": 2519,
+      "product_name": "SMART MAT ORBIS DL SQ400 TW WT",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
     },
     {
       "certification_type": "matter",
-      "product_id": 19,
-      "product_name": null,
-      "software_version": 10008,
-      "timestamp": "2026-12-03T08:43:57+00:00",
-      "vendor_id": 4129,
-      "vendor_name": "Legrand Group"
+      "product_id": 2676,
+      "product_name": "SMART MAT G60 DIM FIL 827 E27",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
     },
     {
       "certification_type": "matter",
-      "product_id": 532,
-      "product_name": "Smart Plug",
-      "software_version": 791014800,
-      "timestamp": "2026-12-03T08:43:57+00:00",
-      "vendor_id": 4631,
-      "vendor_name": "Alexa Elements"
+      "product_id": 2678,
+      "product_name": "SMART MAT E60 DIM FIL 827 E27",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
     },
     {
       "certification_type": "matter",
-      "product_id": 52,
-      "product_name": null,
-      "software_version": 100010100,
-      "timestamp": "2026-12-03T08:43:57+00:00",
-      "vendor_id": 5125,
-      "vendor_name": "Ecovacs"
+      "product_id": 2681,
+      "product_name": "SMART MAT A60 DIM FIL 827 E27",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
     },
     {
       "certification_type": "matter",
-      "product_id": 53,
-      "product_name": null,
-      "software_version": 100010100,
-      "timestamp": "2026-12-03T08:43:57+00:00",
-      "vendor_id": 5125,
-      "vendor_name": "Ecovacs"
+      "product_id": 2682,
+      "product_name": "SMART MAT P40 DIM FIL 827 E14",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
     },
     {
       "certification_type": "matter",
-      "product_id": 378,
-      "product_name": null,
-      "software_version": 262344,
-      "timestamp": "2026-12-03T08:43:57+00:00",
-      "vendor_id": 5155,
-      "vendor_name": "Feit Electric"
+      "product_id": 2684,
+      "product_name": "SMART MAT G53 DIM FILGD 824 E27",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
     },
     {
       "certification_type": "matter",
-      "product_id": 379,
-      "product_name": null,
-      "software_version": 262344,
-      "timestamp": "2026-12-03T08:43:57+00:00",
-      "vendor_id": 5155,
-      "vendor_name": "Feit Electric"
+      "product_id": 2685,
+      "product_name": "SMART MAT E53 DIM FILGD 824 E27",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
     },
     {
       "certification_type": "matter",
-      "product_id": 380,
-      "product_name": null,
-      "software_version": 262344,
-      "timestamp": "2026-12-03T08:43:57+00:00",
-      "vendor_id": 5155,
-      "vendor_name": "Feit Electric"
+      "product_id": 2686,
+      "product_name": "SMART MAT A53 DIM FILGD 824 E27",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
     },
     {
       "certification_type": "matter",
-      "product_id": 381,
-      "product_name": null,
-      "software_version": 262344,
-      "timestamp": "2026-12-03T08:43:57+00:00",
-      "vendor_id": 5155,
-      "vendor_name": "Feit Electric"
+      "product_id": 2687,
+      "product_name": "SMART MAT B40 DIM FIL 827 E14",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
     },
     {
       "certification_type": "matter",
-      "product_id": 382,
-      "product_name": null,
-      "software_version": 262344,
-      "timestamp": "2026-12-03T08:43:57+00:00",
-      "vendor_id": 5155,
-      "vendor_name": "Feit Electric"
+      "product_id": 2711,
+      "product_name": "SMART MAT A100 TW 827 FR E27",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
     },
     {
       "certification_type": "matter",
-      "product_id": 383,
-      "product_name": null,
-      "software_version": 262344,
-      "timestamp": "2026-12-03T08:43:57+00:00",
-      "vendor_id": 5155,
-      "vendor_name": "Feit Electric"
+      "product_id": 2712,
+      "product_name": "SMART MAT G95 100 TW 827 E27",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
     },
     {
       "certification_type": "matter",
-      "product_id": 384,
-      "product_name": null,
-      "software_version": 262344,
-      "timestamp": "2026-12-03T08:43:57+00:00",
-      "vendor_id": 5155,
-      "vendor_name": "Feit Electric"
+      "product_id": 2713,
+      "product_name": "SMART MAT A60 TW 827 FR E27",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
     },
     {
       "certification_type": "matter",
-      "product_id": 385,
-      "product_name": null,
-      "software_version": 262344,
-      "timestamp": "2026-12-03T08:43:57+00:00",
-      "vendor_id": 5155,
-      "vendor_name": "Feit Electric"
+      "product_id": 2715,
+      "product_name": "SMART MAT B40 TW 827 FR E14",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
     },
     {
       "certification_type": "matter",
-      "product_id": 386,
-      "product_name": null,
-      "software_version": 262344,
-      "timestamp": "2026-12-03T08:43:57+00:00",
-      "vendor_id": 5155,
-      "vendor_name": "Feit Electric"
+      "product_id": 2716,
+      "product_name": "SMART MAT P40 TW 827 FR E14",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
     },
     {
       "certification_type": "matter",
-      "product_id": 387,
-      "product_name": null,
-      "software_version": 262344,
-      "timestamp": "2026-12-03T08:43:57+00:00",
-      "vendor_id": 5155,
-      "vendor_name": "Feit Electric"
+      "product_id": 2725,
+      "product_name": "SMART MAT PAR16 RGBW GU10",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
     },
     {
       "certification_type": "matter",
-      "product_id": 21,
-      "product_name": null,
-      "software_version": 100001,
-      "timestamp": "2026-12-03T08:43:57+00:00",
-      "vendor_id": 5247,
-      "vendor_name": "Xthings Inc."
+      "product_id": 2726,
+      "product_name": "SMART MAT PAR16 TW 827 GU10",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
     },
     {
       "certification_type": "matter",
-      "product_id": 41471,
+      "product_id": 2727,
+      "product_name": "SMART MAT PAR16 DIM GU10",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 2755,
+      "product_name": "SMART MAT A60 RGBW 827 FR E27",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 2756,
+      "product_name": "SMART MAT A100 RGBW 827 FR E27",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 2757,
+      "product_name": "SMART MAT P40 RGBW 827 FR E27",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 2763,
+      "product_name": "SMART MAT A60 RGBW 827 FR B22D",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 2764,
+      "product_name": "SMART MAT G95 RGBW 827 FR E27",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 2765,
+      "product_name": "SMART MAT P40 RGBW 827 FR E14",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 2766,
+      "product_name": "SMART MAT B40 RGBW 827 FR E14",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 2774,
+      "product_name": "SMART MAT A40 FIL RGBW 827 E27",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 2775,
+      "product_name": "SMART MAT E40 FIL RGBW 827 E27",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 2776,
+      "product_name": "SMART MAT G40 FIL RGBW 827 E27",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 2836,
+      "product_name": "SMART MAT A75 TW 827 FR E27",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 2837,
+      "product_name": "SMART MAT A75 RGBW 827 FR E27",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 2949,
+      "product_name": "SMART WIFI MAT SPIRAL 500 TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 2957,
+      "product_name": "SMART WIFI MAT TRACKSP OSAKA TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 2963,
+      "product_name": "SMART WIFI MAT FLOOD 100W RGBW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 2969,
+      "product_name": "SMART MAT PLANON PLUS 120X30TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 2970,
+      "product_name": "SMART MAT PLANON FL60X60 RGBTW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 2971,
+      "product_name": "SMART MAT PLANON FL 80X10TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 2972,
+      "product_name": "SMART MAT PLANON PLUS60X60RGBW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 2973,
+      "product_name": "SMART MAT PLANON PLUS45X45RGBW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 2974,
+      "product_name": "SMART MAT PLANON PLUS60X30RGBW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 2984,
+      "product_name": "SMART MAT PLANON PLUS120X30RGBW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 2985,
+      "product_name": "SMART MAT PLANON PLUS 30X30 TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 2987,
+      "product_name": "SMART MAT PLANON PLUS 45X45 TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 2990,
+      "product_name": "SMART MAT PLANON PLUS 60X30 TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 2991,
+      "product_name": "SMART MAT PLANON PLUS 60X60 TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 2992,
+      "product_name": "SMART MAT PLANON PLUS30X30RGBW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 2993,
+      "product_name": "SMART MAT PLANON FL 30X30 TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 2994,
+      "product_name": "SMART MAT PLANON FL 120X30 TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 2995,
+      "product_name": "SMART MAT PLANON FL 120X10 TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 2997,
+      "product_name": "SMART WIFI MAT DL SLIM 85 TW WT",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 2998,
+      "product_name": "SMART WIFI MAT DL SLIM 120 TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 2999,
+      "product_name": "SMART WIFI MAT DL SLIM 225 TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 3000,
+      "product_name": "SMART WIFI MAT SP 86 100DEGRGBTW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 3001,
+      "product_name": "SMART WIFI MAT SP170 110DEGRGBTW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 3003,
+      "product_name": "SMART WIFI MAT STEA485RD RGBTW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 3014,
+      "product_name": "SMART MAT PLANONFLSPARK45X45TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 3016,
+      "product_name": "SMART OUTD MAT BEAMADJWALL RGBTW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 3018,
+      "product_name": "SMART WFMTDECORWALLWOOD210X110TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 3019,
+      "product_name": "SMART MATDECORWALLTWIST230X127TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 3020,
+      "product_name": "SMART MATDECORWALLTWIST230X127TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 3021,
+      "product_name": "SMART WIFI MAT AQUA280X160IP44TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 3022,
+      "product_name": "SMART WIFI MAT AQUA200X200IP44TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 3023,
+      "product_name": "SMART WIFI MAT MAGNET 600X300 TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 3024,
+      "product_name": "SMART WIFI MAT DUPLO 580 IP44 TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 3025,
+      "product_name": "SMART WIFI MAT CYLINDER 450 TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 3026,
+      "product_name": "SMART WIFI MAT WAVE300X300IP44TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 3027,
+      "product_name": "SMART MAT DECORWALLSWAN300X150TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 3028,
+      "product_name": "SMART MAT DISC 400 IP44 TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 3029,
+      "product_name": "SMART WIFI MAT DUPLO 450 IP44 TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 3030,
+      "product_name": "SMART WIFI MAT MAGNET 450X450 TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 3031,
+      "product_name": "SMART WIFI MAT MAGNET 600X300 TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 3032,
+      "product_name": "SMART WIFI MAT BATH W400 IP44 TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 3033,
+      "product_name": "SMART WIFI MAT BATH W300 IP44 TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 3034,
+      "product_name": "SMART WIFI MAT DISC 300 IP44 TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 3035,
+      "product_name": "SMART WIFI MAT DUPLO 300 IP44 TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 3036,
+      "product_name": "SMART WFMTDECORWALLSWAN200X200TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 3037,
+      "product_name": "SMART WIFI MAT MAGNET 300X300 TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 3047,
+      "product_name": "SMART WIFI MAT TRACKSP OSAKA TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 3048,
+      "product_name": "SMART WIFI MAT TRACKSP CIRCLE TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 3049,
+      "product_name": "SMART WIFI MAT TRACKSP CIRCLE TW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 3055,
+      "product_name": "SMART WIFI MAT FLOOD 50W RGBW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 3056,
+      "product_name": "SMART WIFI MAT FLOOD 10W RGBW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 3057,
+      "product_name": "SMART WIFI MAT FLOOD 20W RGBW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 3058,
+      "product_name": "SMART WIFI MAT FLOOD 30W RGBW",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 3059,
+      "product_name": "SMART WIFI MAT CLARIA 490RGBTW ",
+      "software_version": 2,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 32784,
+      "product_name": "Presence Sensor",
+      "software_version": 10000,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4673,
+      "vendor_name": "Samjin"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 6043,
       "product_name": null,
-      "software_version": 262208,
-      "timestamp": "2026-12-03T08:43:57+00:00",
-      "vendor_id": 5593,
-      "vendor_name": "Global Link Distribution, Corp."
+      "software_version": 1500,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4701,
+      "vendor_name": "Tuya"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 6044,
+      "product_name": null,
+      "software_version": 1500,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4701,
+      "vendor_name": "Tuya"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 6045,
+      "product_name": null,
+      "software_version": 1500,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4701,
+      "vendor_name": "Tuya"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 6046,
+      "product_name": null,
+      "software_version": 1500,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4701,
+      "vendor_name": "Tuya"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 6047,
+      "product_name": null,
+      "software_version": 1500,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4701,
+      "vendor_name": "Tuya"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 6048,
+      "product_name": null,
+      "software_version": 1500,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4701,
+      "vendor_name": "Tuya"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 6049,
+      "product_name": null,
+      "software_version": 1500,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4701,
+      "vendor_name": "Tuya"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 6050,
+      "product_name": null,
+      "software_version": 1500,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4701,
+      "vendor_name": "Tuya"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 6051,
+      "product_name": null,
+      "software_version": 1500,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4701,
+      "vendor_name": "Tuya"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 6065,
+      "product_name": null,
+      "software_version": 1500,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4701,
+      "vendor_name": "Tuya"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 6066,
+      "product_name": null,
+      "software_version": 1500,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4701,
+      "vendor_name": "Tuya"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 6067,
+      "product_name": null,
+      "software_version": 1500,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4701,
+      "vendor_name": "Tuya"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 6068,
+      "product_name": null,
+      "software_version": 1500,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 4701,
+      "vendor_name": "Tuya"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 4105,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10239,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10240,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10241,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10242,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10243,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10244,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10245,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10246,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10247,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10248,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10249,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10250,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10251,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10252,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10253,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10254,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10255,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10256,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10257,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10258,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10259,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10260,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10261,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10262,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10263,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10264,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10265,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10266,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10267,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10268,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10269,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10270,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10271,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10272,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10273,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10274,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10275,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10276,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10277,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10278,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10279,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10280,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10281,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10282,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10283,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10284,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10285,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10286,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10287,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10288,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10289,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10290,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10291,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10292,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10293,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10294,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10295,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10296,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10297,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10298,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10299,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10300,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10301,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10302,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10303,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10304,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10305,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10306,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10307,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10308,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10309,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10310,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10311,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10312,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10313,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10314,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10315,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10316,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10317,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10318,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10319,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10320,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10321,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10322,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10323,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10324,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10325,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10326,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10327,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10328,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10329,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10330,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10331,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10332,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10333,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10334,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10335,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10336,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10337,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10338,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10339,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10340,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10341,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10342,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10343,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10344,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10345,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10346,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10347,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10348,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10349,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10350,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10351,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10352,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10353,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10354,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10355,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10356,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10357,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10358,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10359,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10360,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10361,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10362,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10363,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10364,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10365,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10366,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 10367,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5136,
+      "vendor_name": "Quectel"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 1,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5884,
+      "vendor_name": "The Shadery, Inc."
     }
   ],
   "new_vendors": [
@@ -236,54 +2135,9 @@
       "product_id": null,
       "product_name": null,
       "software_version": null,
-      "timestamp": "2026-12-03T08:43:57+00:00",
-      "vendor_id": 5902,
-      "vendor_name": "Span.IO, Inc."
-    },
-    {
-      "certification_type": null,
-      "product_id": null,
-      "product_name": null,
-      "software_version": null,
-      "timestamp": "2026-12-03T08:43:57+00:00",
-      "vendor_id": 5903,
-      "vendor_name": "GD Technology Co., Ltd."
-    },
-    {
-      "certification_type": null,
-      "product_id": null,
-      "product_name": null,
-      "software_version": null,
-      "timestamp": "2026-12-03T08:43:57+00:00",
-      "vendor_id": 5904,
-      "vendor_name": "SAF Tehnika A/S"
-    },
-    {
-      "certification_type": null,
-      "product_id": null,
-      "product_name": null,
-      "software_version": null,
-      "timestamp": "2026-12-03T08:43:57+00:00",
-      "vendor_id": 5905,
-      "vendor_name": "Hangzhou MVAVA Technology Co., Ltd."
-    },
-    {
-      "certification_type": null,
-      "product_id": null,
-      "product_name": null,
-      "software_version": null,
-      "timestamp": "2026-12-03T08:43:57+00:00",
-      "vendor_id": 5906,
-      "vendor_name": "SUMI Technology Co., Ltd."
-    },
-    {
-      "certification_type": null,
-      "product_id": null,
-      "product_name": null,
-      "software_version": null,
-      "timestamp": "2026-12-03T08:43:57+00:00",
-      "vendor_id": 5907,
-      "vendor_name": "Schuss Home Electronic GmbH"
+      "timestamp": "2026-12-04T15:41:34+00:00",
+      "vendor_id": 5487,
+      "vendor_name": "Blaze Automation Pvt Ltd"
     }
   ],
   "stale_vendors": [],
