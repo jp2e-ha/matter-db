@@ -1,28 +1,9 @@
 {
-  "earlier_run_id": 197,
-  "earlier_started_at": "2026-12-04T15:41:34+00:00",
-  "later_run_id": 198,
-  "later_started_at": "2026-12-05T16:07:41+00:00",
-  "new_products": [
-    {
-      "certification_type": "matter",
-      "product_id": 4264,
-      "product_name": null,
-      "software_version": 5,
-      "timestamp": "2026-12-05T16:07:41+00:00",
-      "vendor_id": 4388,
-      "vendor_name": "Jasco Products Company LLC"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 3523,
-      "product_name": null,
-      "software_version": 2,
-      "timestamp": "2026-12-05T16:07:41+00:00",
-      "vendor_id": 5677,
-      "vendor_name": "Louver-Lite Limited"
-    }
-  ],
+  "earlier_run_id": 198,
+  "earlier_started_at": "2026-12-05T16:07:41+00:00",
+  "later_run_id": 199,
+  "later_started_at": "2026-12-06T16:10:28+00:00",
+  "new_products": [],
   "new_vendors": [],
   "stale_vendors": [],
   "updated_products": []
