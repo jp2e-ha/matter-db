@@ -1,125 +1,62 @@
 {
-  "earlier_run_id": 199,
-  "earlier_started_at": "2026-12-06T16:10:28+00:00",
-  "later_run_id": 200,
-  "later_started_at": "2026-12-07T20:32:34+00:00",
+  "earlier_run_id": 200,
+  "earlier_started_at": "2026-12-07T20:32:34+00:00",
+  "later_run_id": 201,
+  "later_started_at": "2026-12-08T19:20:29+00:00",
   "new_products": [
     {
       "certification_type": "matter",
-      "product_id": 10241,
-      "product_name": "Aqara Smart Lock U300",
-      "software_version": 1029,
-      "timestamp": "2026-12-07T20:32:34+00:00",
-      "vendor_id": 4447,
-      "vendor_name": "Aqara"
+      "product_id": 8864,
+      "product_name": "LG Smart Thermostat",
+      "software_version": 1010001,
+      "timestamp": "2026-12-08T19:20:29+00:00",
+      "vendor_id": 4142,
+      "vendor_name": "LG Electronics"
     },
     {
       "certification_type": "matter",
-      "product_id": 10257,
-      "product_name": "Smart Lock U250",
-      "software_version": 3104,
-      "timestamp": "2026-12-07T20:32:34+00:00",
-      "vendor_id": 4447,
-      "vendor_name": "Aqara"
+      "product_id": 849,
+      "product_name": "Universaldimmer LED",
+      "software_version": 16777280,
+      "timestamp": "2026-12-08T19:20:29+00:00",
+      "vendor_id": 4474,
+      "vendor_name": "Insta GmbH"
     },
     {
       "certification_type": "matter",
-      "product_id": 85,
-      "product_name": "Eve MotionBlinds",
-      "software_version": 9680,
-      "timestamp": "2026-12-07T20:32:34+00:00",
-      "vendor_id": 4874,
-      "vendor_name": "Eve"
+      "product_id": 32774,
+      "product_name": "KLIPPBOK water leak sensor",
+      "software_version": 16842753,
+      "timestamp": "2026-12-08T19:20:29+00:00",
+      "vendor_id": 4476,
+      "vendor_name": "IKEA of Sweden"
     },
     {
       "certification_type": "matter",
-      "product_id": 98,
-      "product_name": "Eve MotionBlinds",
-      "software_version": 9680,
-      "timestamp": "2026-12-07T20:32:34+00:00",
-      "vendor_id": 4874,
-      "vendor_name": "Eve"
+      "product_id": 4103,
+      "product_name": "Heiman smart CO sensor",
+      "software_version": 16,
+      "timestamp": "2026-12-08T19:20:29+00:00",
+      "vendor_id": 4619,
+      "vendor_name": "HEIMAN"
     },
     {
       "certification_type": "matter",
-      "product_id": 99,
-      "product_name": "Eve MotionBlinds",
-      "software_version": 9680,
-      "timestamp": "2026-12-07T20:32:34+00:00",
-      "vendor_id": 4874,
-      "vendor_name": "Eve"
+      "product_id": 4163,
+      "product_name": null,
+      "software_version": 65537,
+      "timestamp": "2026-12-08T19:20:29+00:00",
+      "vendor_id": 4619,
+      "vendor_name": "HEIMAN"
     },
     {
       "certification_type": "matter",
-      "product_id": 100,
-      "product_name": "Eve MotionBlinds for Curtains",
-      "software_version": 9680,
-      "timestamp": "2026-12-07T20:32:34+00:00",
-      "vendor_id": 4874,
-      "vendor_name": "Eve"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 109,
-      "product_name": "Eve MotionBlinds",
-      "software_version": 9680,
-      "timestamp": "2026-12-07T20:32:34+00:00",
-      "vendor_id": 4874,
-      "vendor_name": "Eve"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 112,
-      "product_name": "Eve MotionBlinds",
-      "software_version": 9680,
-      "timestamp": "2026-12-07T20:32:34+00:00",
-      "vendor_id": 4874,
-      "vendor_name": "Eve"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 113,
-      "product_name": "Eve MotionBlinds",
-      "software_version": 9680,
-      "timestamp": "2026-12-07T20:32:34+00:00",
-      "vendor_id": 4874,
-      "vendor_name": "Eve"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 114,
-      "product_name": "Eve MotionBlinds",
-      "software_version": 9680,
-      "timestamp": "2026-12-07T20:32:34+00:00",
-      "vendor_id": 4874,
-      "vendor_name": "Eve"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 115,
-      "product_name": "Eve MotionBlinds",
-      "software_version": 9680,
-      "timestamp": "2026-12-07T20:32:34+00:00",
-      "vendor_id": 4874,
-      "vendor_name": "Eve"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 257,
-      "product_name": "Smart Home Hub(Door)",
-      "software_version": 1,
-      "timestamp": "2026-12-07T20:32:34+00:00",
-      "vendor_id": 5604,
-      "vendor_name": "YKK AP Inc."
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 1201,
+      "product_id": 5122,
       "product_name": null,
       "software_version": 1,
-      "timestamp": "2026-12-07T20:32:34+00:00",
-      "vendor_id": 5900,
-      "vendor_name": "Electrical Code Academy, Inc."
+      "timestamp": "2026-12-08T19:20:29+00:00",
+      "vendor_id": 5127,
+      "vendor_name": "ThirdReality"
     }
   ],
   "new_vendors": [],
