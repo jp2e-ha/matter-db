@@ -1,65 +1,165 @@
 {
-  "earlier_run_id": 200,
-  "earlier_started_at": "2026-12-07T20:32:34+00:00",
-  "later_run_id": 201,
-  "later_started_at": "2026-12-08T19:20:29+00:00",
+  "earlier_run_id": 201,
+  "earlier_started_at": "2026-12-08T19:20:29+00:00",
+  "later_run_id": 202,
+  "later_started_at": "2026-12-09T22:07:35+00:00",
   "new_products": [
     {
       "certification_type": "matter",
-      "product_id": 8864,
-      "product_name": "LG Smart Thermostat",
-      "software_version": 1010001,
-      "timestamp": "2026-12-08T19:20:29+00:00",
-      "vendor_id": 4142,
-      "vendor_name": "LG Electronics"
+      "product_id": 8,
+      "product_name": "Netatmo Thermo Hub",
+      "software_version": 1040,
+      "timestamp": "2026-12-09T22:07:35+00:00",
+      "vendor_id": 4129,
+      "vendor_name": "Legrand Group"
     },
     {
       "certification_type": "matter",
-      "product_id": 849,
-      "product_name": "Universaldimmer LED",
-      "software_version": 16777280,
-      "timestamp": "2026-12-08T19:20:29+00:00",
-      "vendor_id": 4474,
-      "vendor_name": "Insta GmbH"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 32774,
-      "product_name": "KLIPPBOK water leak sensor",
-      "software_version": 16842753,
-      "timestamp": "2026-12-08T19:20:29+00:00",
-      "vendor_id": 4476,
-      "vendor_name": "IKEA of Sweden"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4103,
-      "product_name": "Heiman smart CO sensor",
-      "software_version": 16,
-      "timestamp": "2026-12-08T19:20:29+00:00",
-      "vendor_id": 4619,
-      "vendor_name": "HEIMAN"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4163,
+      "product_id": 61447,
       "product_name": null,
-      "software_version": 65537,
-      "timestamp": "2026-12-08T19:20:29+00:00",
-      "vendor_id": 4619,
-      "vendor_name": "HEIMAN"
+      "software_version": 202607131,
+      "timestamp": "2026-12-09T22:07:35+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
     },
     {
       "certification_type": "matter",
-      "product_id": 5122,
+      "product_id": 61448,
+      "product_name": null,
+      "software_version": 202607131,
+      "timestamp": "2026-12-09T22:07:35+00:00",
+      "vendor_id": 4489,
+      "vendor_name": "LEDVANCE"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 12288,
+      "product_name": "window covering",
+      "software_version": 1,
+      "timestamp": "2026-12-09T22:07:35+00:00",
+      "vendor_id": 4934,
+      "vendor_name": "Rafael"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 65516,
+      "product_name": "HooRii Smoke CO Alarm",
+      "software_version": 17039365,
+      "timestamp": "2026-12-09T22:07:35+00:00",
+      "vendor_id": 4945,
+      "vendor_name": "HooRii Technology"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 14352,
+      "product_name": "Govee Outdoor Laser Light",
+      "software_version": 2,
+      "timestamp": "2026-12-09T22:07:35+00:00",
+      "vendor_id": 4999,
+      "vendor_name": "Govee"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 20548,
+      "product_name": null,
+      "software_version": 29,
+      "timestamp": "2026-12-09T22:07:35+00:00",
+      "vendor_id": 4999,
+      "vendor_name": "Govee"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 28788,
+      "product_name": null,
+      "software_version": 2,
+      "timestamp": "2026-12-09T22:07:35+00:00",
+      "vendor_id": 4999,
+      "vendor_name": "Govee"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 5565,
       "product_name": null,
       "software_version": 1,
-      "timestamp": "2026-12-08T19:20:29+00:00",
-      "vendor_id": 5127,
-      "vendor_name": "ThirdReality"
+      "timestamp": "2026-12-09T22:07:35+00:00",
+      "vendor_id": 5829,
+      "vendor_name": "AUPU Intelligent Technology Corporation Limited"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 5566,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-09T22:07:35+00:00",
+      "vendor_id": 5829,
+      "vendor_name": "AUPU Intelligent Technology Corporation Limited"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 5679,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-09T22:07:35+00:00",
+      "vendor_id": 5829,
+      "vendor_name": "AUPU Intelligent Technology Corporation Limited"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 6308,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-09T22:07:35+00:00",
+      "vendor_id": 5829,
+      "vendor_name": "AUPU Intelligent Technology Corporation Limited"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 6341,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-09T22:07:35+00:00",
+      "vendor_id": 5829,
+      "vendor_name": "AUPU Intelligent Technology Corporation Limited"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 6346,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-09T22:07:35+00:00",
+      "vendor_id": 5829,
+      "vendor_name": "AUPU Intelligent Technology Corporation Limited"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 6347,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-09T22:07:35+00:00",
+      "vendor_id": 5829,
+      "vendor_name": "AUPU Intelligent Technology Corporation Limited"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 6348,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-09T22:07:35+00:00",
+      "vendor_id": 5829,
+      "vendor_name": "AUPU Intelligent Technology Corporation Limited"
     }
   ],
-  "new_vendors": [],
+  "new_vendors": [
+    {
+      "certification_type": null,
+      "product_id": null,
+      "product_name": null,
+      "software_version": null,
+      "timestamp": "2026-12-09T22:07:35+00:00",
+      "vendor_id": 5908,
+      "vendor_name": "Eforthink Technology Co., Ltd."
+    }
+  ],
   "stale_vendors": [],
   "updated_products": []
 }
