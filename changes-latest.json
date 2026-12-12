@@ -1,1200 +1,236 @@
 {
-  "earlier_run_id": 202,
-  "earlier_started_at": "2026-12-09T22:07:35+00:00",
-  "later_run_id": 203,
-  "later_started_at": "2026-12-10T23:46:13+00:00",
+  "earlier_run_id": 203,
+  "earlier_started_at": "2026-12-10T23:46:13+00:00",
+  "later_run_id": 204,
+  "later_started_at": "2026-12-12T00:12:49+00:00",
   "new_products": [
     {
       "certification_type": "matter",
-      "product_id": 5767,
+      "product_id": 8896,
+      "product_name": "LG Smart Deadbolt Lock",
+      "software_version": 1266,
+      "timestamp": "2026-12-12T00:12:49+00:00",
+      "vendor_id": 4142,
+      "vendor_name": "LG Electronics"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 4711,
       "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-10T23:46:13+00:00",
+      "software_version": 5,
+      "timestamp": "2026-12-12T00:12:49+00:00",
+      "vendor_id": 4388,
+      "vendor_name": "Jasco Products Company LLC"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 5541,
+      "product_name": null,
+      "software_version": 20003,
+      "timestamp": "2026-12-12T00:12:49+00:00",
       "vendor_id": 4701,
       "vendor_name": "Tuya"
     },
     {
       "certification_type": "matter",
-      "product_id": 5768,
+      "product_id": 6390,
       "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-10T23:46:13+00:00",
+      "software_version": 20003,
+      "timestamp": "2026-12-12T00:12:49+00:00",
       "vendor_id": 4701,
       "vendor_name": "Tuya"
     },
     {
       "certification_type": "matter",
-      "product_id": 5769,
+      "product_id": 6391,
       "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-10T23:46:13+00:00",
+      "software_version": 20003,
+      "timestamp": "2026-12-12T00:12:49+00:00",
       "vendor_id": 4701,
       "vendor_name": "Tuya"
     },
     {
       "certification_type": "matter",
-      "product_id": 5770,
+      "product_id": 6392,
       "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-10T23:46:13+00:00",
+      "software_version": 20003,
+      "timestamp": "2026-12-12T00:12:49+00:00",
       "vendor_id": 4701,
       "vendor_name": "Tuya"
     },
     {
       "certification_type": "matter",
-      "product_id": 5771,
+      "product_id": 6393,
       "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-10T23:46:13+00:00",
+      "software_version": 20003,
+      "timestamp": "2026-12-12T00:12:49+00:00",
       "vendor_id": 4701,
       "vendor_name": "Tuya"
     },
     {
       "certification_type": "matter",
-      "product_id": 5772,
+      "product_id": 6394,
       "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-10T23:46:13+00:00",
+      "software_version": 20003,
+      "timestamp": "2026-12-12T00:12:49+00:00",
       "vendor_id": 4701,
       "vendor_name": "Tuya"
     },
     {
       "certification_type": "matter",
-      "product_id": 5773,
+      "product_id": 6395,
       "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-10T23:46:13+00:00",
+      "software_version": 20003,
+      "timestamp": "2026-12-12T00:12:49+00:00",
       "vendor_id": 4701,
       "vendor_name": "Tuya"
     },
     {
       "certification_type": "matter",
-      "product_id": 5774,
+      "product_id": 6402,
       "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-10T23:46:13+00:00",
+      "software_version": 20003,
+      "timestamp": "2026-12-12T00:12:49+00:00",
       "vendor_id": 4701,
       "vendor_name": "Tuya"
     },
     {
       "certification_type": "matter",
-      "product_id": 5775,
+      "product_id": 6403,
       "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-10T23:46:13+00:00",
+      "software_version": 20003,
+      "timestamp": "2026-12-12T00:12:49+00:00",
       "vendor_id": 4701,
       "vendor_name": "Tuya"
     },
     {
       "certification_type": "matter",
-      "product_id": 5776,
+      "product_id": 6422,
       "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-10T23:46:13+00:00",
+      "software_version": 20003,
+      "timestamp": "2026-12-12T00:12:49+00:00",
       "vendor_id": 4701,
       "vendor_name": "Tuya"
     },
     {
       "certification_type": "matter",
-      "product_id": 5777,
+      "product_id": 6423,
       "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-10T23:46:13+00:00",
+      "software_version": 20003,
+      "timestamp": "2026-12-12T00:12:49+00:00",
       "vendor_id": 4701,
       "vendor_name": "Tuya"
     },
     {
       "certification_type": "matter",
-      "product_id": 5778,
+      "product_id": 6424,
       "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-10T23:46:13+00:00",
+      "software_version": 20003,
+      "timestamp": "2026-12-12T00:12:49+00:00",
       "vendor_id": 4701,
       "vendor_name": "Tuya"
     },
     {
       "certification_type": "matter",
-      "product_id": 5779,
+      "product_id": 6433,
       "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-10T23:46:13+00:00",
+      "software_version": 20003,
+      "timestamp": "2026-12-12T00:12:49+00:00",
       "vendor_id": 4701,
       "vendor_name": "Tuya"
     },
     {
       "certification_type": "matter",
-      "product_id": 5780,
+      "product_id": 6434,
       "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-10T23:46:13+00:00",
+      "software_version": 20003,
+      "timestamp": "2026-12-12T00:12:49+00:00",
       "vendor_id": 4701,
       "vendor_name": "Tuya"
     },
     {
       "certification_type": "matter",
-      "product_id": 5781,
+      "product_id": 4881,
       "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4701,
-      "vendor_name": "Tuya"
+      "software_version": 30,
+      "timestamp": "2026-12-12T00:12:49+00:00",
+      "vendor_id": 4999,
+      "vendor_name": "Govee"
     },
     {
       "certification_type": "matter",
-      "product_id": 5782,
+      "product_id": 4882,
       "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4701,
-      "vendor_name": "Tuya"
+      "software_version": 30,
+      "timestamp": "2026-12-12T00:12:49+00:00",
+      "vendor_id": 4999,
+      "vendor_name": "Govee"
     },
     {
       "certification_type": "matter",
-      "product_id": 5783,
+      "product_id": 41745,
       "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4701,
-      "vendor_name": "Tuya"
+      "software_version": 30,
+      "timestamp": "2026-12-12T00:12:49+00:00",
+      "vendor_id": 4999,
+      "vendor_name": "Govee"
     },
     {
       "certification_type": "matter",
-      "product_id": 5784,
+      "product_id": 41746,
       "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4701,
-      "vendor_name": "Tuya"
+      "software_version": 30,
+      "timestamp": "2026-12-12T00:12:49+00:00",
+      "vendor_id": 4999,
+      "vendor_name": "Govee"
     },
     {
       "certification_type": "matter",
-      "product_id": 5785,
+      "product_id": 41840,
       "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4701,
-      "vendor_name": "Tuya"
+      "software_version": 30,
+      "timestamp": "2026-12-12T00:12:49+00:00",
+      "vendor_id": 4999,
+      "vendor_name": "Govee"
     },
     {
       "certification_type": "matter",
-      "product_id": 5786,
+      "product_id": 41841,
       "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4701,
-      "vendor_name": "Tuya"
+      "software_version": 30,
+      "timestamp": "2026-12-12T00:12:49+00:00",
+      "vendor_id": 4999,
+      "vendor_name": "Govee"
     },
     {
       "certification_type": "matter",
-      "product_id": 5787,
+      "product_id": 41842,
       "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4701,
-      "vendor_name": "Tuya"
+      "software_version": 30,
+      "timestamp": "2026-12-12T00:12:49+00:00",
+      "vendor_id": 4999,
+      "vendor_name": "Govee"
     },
     {
       "certification_type": "matter",
-      "product_id": 5788,
-      "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4701,
-      "vendor_name": "Tuya"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 5789,
-      "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4701,
-      "vendor_name": "Tuya"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 5793,
-      "product_name": null,
-      "software_version": 1500,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4701,
-      "vendor_name": "Tuya"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4631,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4632,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4633,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4634,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4635,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4636,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4637,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4638,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4639,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4640,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4641,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4642,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4643,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4644,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4645,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4646,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4647,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4648,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4649,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4650,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4651,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4652,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4653,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4654,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4655,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4656,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4657,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4658,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4659,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4660,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4661,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4662,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4663,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4664,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4665,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4666,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4667,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4668,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4669,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4670,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4671,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4672,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4673,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4674,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4675,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4676,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4677,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4678,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4679,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4680,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4681,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4682,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4683,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4684,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4685,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4686,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4687,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4688,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4689,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4690,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4691,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4692,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4693,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4694,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4695,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4696,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 45061,
-      "product_name": "K1T",
-      "software_version": 10000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 45062,
-      "product_name": "K2T",
-      "software_version": 10000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 45063,
-      "product_name": "K3T",
-      "software_version": 10000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 45064,
-      "product_name": null,
-      "software_version": 10000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 45065,
-      "product_name": null,
-      "software_version": 10000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 45066,
-      "product_name": null,
-      "software_version": 10000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 45067,
-      "product_name": null,
-      "software_version": 10000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 45068,
-      "product_name": null,
-      "software_version": 10000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 45069,
-      "product_name": null,
-      "software_version": 10000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 45070,
-      "product_name": null,
-      "software_version": 10000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 45071,
-      "product_name": null,
-      "software_version": 10000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 45072,
-      "product_name": null,
-      "software_version": 10000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 45073,
-      "product_name": null,
-      "software_version": 10000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 45074,
-      "product_name": null,
-      "software_version": 10000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 45855,
-      "product_name": "MK3",
-      "software_version": 1000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 45856,
-      "product_name": null,
-      "software_version": 10000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 45857,
-      "product_name": null,
-      "software_version": 10000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 45858,
-      "product_name": null,
-      "software_version": 10000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 45859,
-      "product_name": null,
-      "software_version": 10000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 45860,
-      "product_name": null,
-      "software_version": 10000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 46621,
-      "product_name": null,
-      "software_version": 10000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 46622,
-      "product_name": null,
-      "software_version": 10000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 46623,
-      "product_name": null,
-      "software_version": 10000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 46624,
-      "product_name": null,
-      "software_version": 10000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 46625,
-      "product_name": null,
-      "software_version": 10000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 47384,
-      "product_name": null,
-      "software_version": 1000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 47385,
-      "product_name": null,
-      "software_version": 1000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 47386,
-      "product_name": null,
-      "software_version": 10000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 47387,
-      "product_name": null,
-      "software_version": 10000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 47389,
-      "product_name": null,
-      "software_version": 10000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 47390,
-      "product_name": null,
-      "software_version": 10000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 47391,
-      "product_name": null,
-      "software_version": 1000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 47392,
-      "product_name": null,
-      "software_version": 1000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 47393,
-      "product_name": null,
-      "software_version": 1000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 47394,
-      "product_name": null,
-      "software_version": 1000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5535,
-      "vendor_name": "Ltech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 258,
-      "product_name": "Smart Home Hub(Window/Shutter)",
-      "software_version": 1,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5604,
-      "vendor_name": "YKK AP Inc."
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 1,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5611,
-      "vendor_name": "HiDew S.r.l"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 4096,
-      "product_name": "Insignia Portable Air Conditioner",
-      "software_version": 113,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5800,
-      "vendor_name": "Best Buy China Ltd."
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 1,
+      "product_id": 256,
       "product_name": null,
       "software_version": 202607131,
-      "timestamp": "2026-12-10T23:46:13+00:00",
+      "timestamp": "2026-12-12T00:12:49+00:00",
       "vendor_id": 5856,
       "vendor_name": "Xiamen Longstar Lighting Co., Ltd."
     },
     {
       "certification_type": "matter",
-      "product_id": 16,
+      "product_id": 257,
       "product_name": null,
       "software_version": 202607131,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5856,
-      "vendor_name": "Xiamen Longstar Lighting Co., Ltd."
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 17,
-      "product_name": null,
-      "software_version": 202607131,
-      "timestamp": "2026-12-10T23:46:13+00:00",
+      "timestamp": "2026-12-12T00:12:49+00:00",
       "vendor_id": 5856,
       "vendor_name": "Xiamen Longstar Lighting Co., Ltd."
     }
   ],
-  "new_vendors": [
-    {
-      "certification_type": null,
-      "product_id": null,
-      "product_name": null,
-      "software_version": null,
-      "timestamp": "2026-12-10T23:46:13+00:00",
-      "vendor_id": 5909,
-      "vendor_name": "Daniel Benson"
-    }
-  ],
+  "new_vendors": [],
   "stale_vendors": [],
   "updated_products": []
 }
