@@ -1,6 +1,6 @@
 # matter-db sync diff
 
-Comparing **run 204** (`2026-12-12T00:12:49+00:00`) to **run 205** (`2026-12-12T22:56:04+00:00`).
+Comparing **run 205** (`2026-12-12T22:56:04+00:00`) to **run 206** (`2026-12-13T22:38:40+00:00`).
 
 **Summary:** +0 products, ~0 updated, +0 vendors, ~0 stale
 
