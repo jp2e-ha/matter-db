@@ -1,19 +1,22 @@
 # matter-db sync diff
 
-Comparing **run 205** (`2026-12-12T22:56:04+00:00`) to **run 206** (`2026-12-13T22:38:40+00:00`).
+Comparing **run 206** (`2026-12-13T22:38:40+00:00`) to **run 207** (`2026-12-15T03:14:51+00:00`).
 
-**Summary:** +0 products, ~0 updated, +0 vendors, ~0 stale
+**Summary:** +2 products, ~0 updated, +0 vendors, ~0 stale
 
 | change | count |
 |---|---:|
-| new products | 0 |
+| new products | 2 |
 | updated products | 0 |
 | new vendors | 0 |
 | stale vendors | 0 |
 
-## New products (0)
+## New products (2)
 
-_None._
+| vendor | product | sw_version | cert_type | timestamp |
+|---|---|---:|---|---|
+| Ductech | smart switch | 1 | matter | 2026-12-15T03:14:51+00:00 |
+| Sensereo | MSC-1 | 17039365 | matter | 2026-12-15T03:14:51+00:00 |
 
 ## Updated products (0)
 

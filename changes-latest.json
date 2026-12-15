@@ -1,9 +1,28 @@
 {
-  "earlier_run_id": 205,
-  "earlier_started_at": "2026-12-12T22:56:04+00:00",
-  "later_run_id": 206,
-  "later_started_at": "2026-12-13T22:38:40+00:00",
-  "new_products": [],
+  "earlier_run_id": 206,
+  "earlier_started_at": "2026-12-13T22:38:40+00:00",
+  "later_run_id": 207,
+  "later_started_at": "2026-12-15T03:14:51+00:00",
+  "new_products": [
+    {
+      "certification_type": "matter",
+      "product_id": 4103,
+      "product_name": "smart switch",
+      "software_version": 1,
+      "timestamp": "2026-12-15T03:14:51+00:00",
+      "vendor_id": 5151,
+      "vendor_name": "Ductech"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 2,
+      "product_name": "MSC-1",
+      "software_version": 17039365,
+      "timestamp": "2026-12-15T03:14:51+00:00",
+      "vendor_id": 5526,
+      "vendor_name": "Sensereo"
+    }
+  ],
   "new_vendors": [],
   "stale_vendors": [],
   "updated_products": []
