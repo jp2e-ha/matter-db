@@ -1,41 +1,31 @@
 # matter-db sync diff
 
-Comparing **run 207** (`2026-12-15T03:14:51+00:00`) to **run 208** (`2026-12-16T02:49:18+00:00`).
+Comparing **run 208** (`2026-12-16T02:49:18+00:00`) to **run 209** (`2026-12-16T17:48:24+00:00`).
 
-**Summary:** +11 products, ~0 updated, +1 vendors, ~0 stale
+**Summary:** +0 products, ~0 updated, +3 vendors, ~0 stale
 
 | change | count |
 |---|---:|
-| new products | 11 |
+| new products | 0 |
 | updated products | 0 |
-| new vendors | 1 |
+| new vendors | 3 |
 | stale vendors | 0 |
 
-## New products (11)
+## New products (0)
 
-| vendor | product | sw_version | cert_type | timestamp |
-|---|---|---:|---|---|
-| LEDVANCE | 4489/61456 | 202609091 | matter | 2026-12-16T02:49:18+00:00 |
-| LEDVANCE | 4489/61458 | 202609091 | matter | 2026-12-16T02:49:18+00:00 |
-| HOPERF | 5232/32769 | 100 | matter | 2026-12-16T02:49:18+00:00 |
-| Morelinks | 5788/38912 | 66051 | matter | 2026-12-16T02:49:18+00:00 |
-| Morelinks | 5788/38913 | 66051 | matter | 2026-12-16T02:49:18+00:00 |
-| Morelinks | 5788/38914 | 66051 | matter | 2026-12-16T02:49:18+00:00 |
-| Morelinks | 5788/38915 | 66051 | matter | 2026-12-16T02:49:18+00:00 |
-| Morelinks | 5788/38916 | 66051 | matter | 2026-12-16T02:49:18+00:00 |
-| Morelinks | 5788/38917 | 66051 | matter | 2026-12-16T02:49:18+00:00 |
-| Morelinks | 5788/38918 | 66051 | matter | 2026-12-16T02:49:18+00:00 |
-| Morelinks | 5788/38919 | 66051 | matter | 2026-12-16T02:49:18+00:00 |
+_None._
 
 ## Updated products (0)
 
 _None._
 
-## New vendors (1)
+## New vendors (3)
 
 | vendor_id | vendor | timestamp |
 |---:|---|---|
-| 5910 | Clas Ohlson AB | 2026-12-16T02:49:18+00:00 |
+| 4191 | Eaton Corporation | 2026-12-16T17:48:24+00:00 |
+| 5911 | Vyba Ltd | 2026-12-16T17:48:24+00:00 |
+| 5912 | NTT DOCOMO, INC. | 2026-12-16T17:48:24+00:00 |
 
 ## Stale vendors (0)
 

@@ -1,118 +1,36 @@
 {
-  "earlier_run_id": 207,
-  "earlier_started_at": "2026-12-15T03:14:51+00:00",
-  "later_run_id": 208,
-  "later_started_at": "2026-12-16T02:49:18+00:00",
-  "new_products": [
-    {
-      "certification_type": "matter",
-      "product_id": 61456,
-      "product_name": null,
-      "software_version": 202609091,
-      "timestamp": "2026-12-16T02:49:18+00:00",
-      "vendor_id": 4489,
-      "vendor_name": "LEDVANCE"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 61458,
-      "product_name": null,
-      "software_version": 202609091,
-      "timestamp": "2026-12-16T02:49:18+00:00",
-      "vendor_id": 4489,
-      "vendor_name": "LEDVANCE"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 32769,
-      "product_name": null,
-      "software_version": 100,
-      "timestamp": "2026-12-16T02:49:18+00:00",
-      "vendor_id": 5232,
-      "vendor_name": "HOPERF"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 38912,
-      "product_name": null,
-      "software_version": 66051,
-      "timestamp": "2026-12-16T02:49:18+00:00",
-      "vendor_id": 5788,
-      "vendor_name": "Morelinks"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 38913,
-      "product_name": null,
-      "software_version": 66051,
-      "timestamp": "2026-12-16T02:49:18+00:00",
-      "vendor_id": 5788,
-      "vendor_name": "Morelinks"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 38914,
-      "product_name": null,
-      "software_version": 66051,
-      "timestamp": "2026-12-16T02:49:18+00:00",
-      "vendor_id": 5788,
-      "vendor_name": "Morelinks"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 38915,
-      "product_name": null,
-      "software_version": 66051,
-      "timestamp": "2026-12-16T02:49:18+00:00",
-      "vendor_id": 5788,
-      "vendor_name": "Morelinks"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 38916,
-      "product_name": null,
-      "software_version": 66051,
-      "timestamp": "2026-12-16T02:49:18+00:00",
-      "vendor_id": 5788,
-      "vendor_name": "Morelinks"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 38917,
-      "product_name": null,
-      "software_version": 66051,
-      "timestamp": "2026-12-16T02:49:18+00:00",
-      "vendor_id": 5788,
-      "vendor_name": "Morelinks"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 38918,
-      "product_name": null,
-      "software_version": 66051,
-      "timestamp": "2026-12-16T02:49:18+00:00",
-      "vendor_id": 5788,
-      "vendor_name": "Morelinks"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 38919,
-      "product_name": null,
-      "software_version": 66051,
-      "timestamp": "2026-12-16T02:49:18+00:00",
-      "vendor_id": 5788,
-      "vendor_name": "Morelinks"
-    }
-  ],
+  "earlier_run_id": 208,
+  "earlier_started_at": "2026-12-16T02:49:18+00:00",
+  "later_run_id": 209,
+  "later_started_at": "2026-12-16T17:48:24+00:00",
+  "new_products": [],
   "new_vendors": [
     {
       "certification_type": null,
       "product_id": null,
       "product_name": null,
       "software_version": null,
-      "timestamp": "2026-12-16T02:49:18+00:00",
-      "vendor_id": 5910,
-      "vendor_name": "Clas Ohlson AB"
+      "timestamp": "2026-12-16T17:48:24+00:00",
+      "vendor_id": 4191,
+      "vendor_name": "Eaton Corporation"
+    },
+    {
+      "certification_type": null,
+      "product_id": null,
+      "product_name": null,
+      "software_version": null,
+      "timestamp": "2026-12-16T17:48:24+00:00",
+      "vendor_id": 5911,
+      "vendor_name": "Vyba Ltd"
+    },
+    {
+      "certification_type": null,
+      "product_id": null,
+      "product_name": null,
+      "software_version": null,
+      "timestamp": "2026-12-16T17:48:24+00:00",
+      "vendor_id": 5912,
+      "vendor_name": "NTT DOCOMO, INC."
     }
   ],
   "stale_vendors": [],
