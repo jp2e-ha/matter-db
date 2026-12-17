@@ -1,38 +1,29 @@
 {
-  "earlier_run_id": 208,
-  "earlier_started_at": "2026-12-16T02:49:18+00:00",
-  "later_run_id": 209,
-  "later_started_at": "2026-12-16T17:48:24+00:00",
-  "new_products": [],
-  "new_vendors": [
+  "earlier_run_id": 209,
+  "earlier_started_at": "2026-12-16T17:48:24+00:00",
+  "later_run_id": 210,
+  "later_started_at": "2026-12-17T13:59:32+00:00",
+  "new_products": [
     {
-      "certification_type": null,
-      "product_id": null,
-      "product_name": null,
-      "software_version": null,
-      "timestamp": "2026-12-16T17:48:24+00:00",
-      "vendor_id": 4191,
-      "vendor_name": "Eaton Corporation"
+      "certification_type": "matter",
+      "product_id": 8193,
+      "product_name": "LG Temperature Sensor ",
+      "software_version": 11001,
+      "timestamp": "2026-12-17T13:59:32+00:00",
+      "vendor_id": 4142,
+      "vendor_name": "LG Electronics"
     },
     {
-      "certification_type": null,
-      "product_id": null,
+      "certification_type": "matter",
+      "product_id": 1126,
       "product_name": null,
-      "software_version": null,
-      "timestamp": "2026-12-16T17:48:24+00:00",
-      "vendor_id": 5911,
-      "vendor_name": "Vyba Ltd"
-    },
-    {
-      "certification_type": null,
-      "product_id": null,
-      "product_name": null,
-      "software_version": null,
-      "timestamp": "2026-12-16T17:48:24+00:00",
-      "vendor_id": 5912,
-      "vendor_name": "NTT DOCOMO, INC."
+      "software_version": 1,
+      "timestamp": "2026-12-17T13:59:32+00:00",
+      "vendor_id": 5906,
+      "vendor_name": "SUMI Technology Co., Ltd."
     }
   ],
+  "new_vendors": [],
   "stale_vendors": [],
   "updated_products": []
 }
