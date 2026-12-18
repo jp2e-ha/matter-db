@@ -1,30 +1,30 @@
 # matter-db sync diff
 
-Comparing **run 209** (`2026-12-16T17:48:24+00:00`) to **run 210** (`2026-12-17T13:59:32+00:00`).
+Comparing **run 210** (`2026-12-17T13:59:32+00:00`) to **run 211** (`2026-12-18T13:40:11+00:00`).
 
-**Summary:** +2 products, ~0 updated, +0 vendors, ~0 stale
+**Summary:** +0 products, ~0 updated, +2 vendors, ~0 stale
 
 | change | count |
 |---|---:|
-| new products | 2 |
+| new products | 0 |
 | updated products | 0 |
-| new vendors | 0 |
+| new vendors | 2 |
 | stale vendors | 0 |
 
-## New products (2)
+## New products (0)
 
-| vendor | product | sw_version | cert_type | timestamp |
-|---|---|---:|---|---|
-| LG Electronics | LG Temperature Sensor  | 11001 | matter | 2026-12-17T13:59:32+00:00 |
-| SUMI Technology Co., Ltd. | 5906/1126 | 1 | matter | 2026-12-17T13:59:32+00:00 |
+_None._
 
 ## Updated products (0)
 
 _None._
 
-## New vendors (0)
+## New vendors (2)
 
-_None._
+| vendor_id | vendor | timestamp |
+|---:|---|---|
+| 5913 | Conol Inc. | 2026-12-18T13:40:11+00:00 |
+| 5914 | LTF Technology LLC | 2026-12-18T13:40:11+00:00 |
 
 ## Stale vendors (0)
 
