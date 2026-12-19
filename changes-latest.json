@@ -1,29 +1,29 @@
 {
-  "earlier_run_id": 210,
-  "earlier_started_at": "2026-12-17T13:59:32+00:00",
-  "later_run_id": 211,
-  "later_started_at": "2026-12-18T13:40:11+00:00",
-  "new_products": [],
-  "new_vendors": [
+  "earlier_run_id": 211,
+  "earlier_started_at": "2026-12-18T13:40:11+00:00",
+  "later_run_id": 212,
+  "later_started_at": "2026-12-19T12:58:08+00:00",
+  "new_products": [
     {
-      "certification_type": null,
-      "product_id": null,
-      "product_name": null,
-      "software_version": null,
-      "timestamp": "2026-12-18T13:40:11+00:00",
-      "vendor_id": 5913,
-      "vendor_name": "Conol Inc."
+      "certification_type": "matter",
+      "product_id": 20480,
+      "product_name": "LILJEBAGGE radiator thermostat",
+      "software_version": 16842764,
+      "timestamp": "2026-12-19T12:58:08+00:00",
+      "vendor_id": 4476,
+      "vendor_name": "IKEA of Sweden"
     },
     {
-      "certification_type": null,
-      "product_id": null,
+      "certification_type": "matter",
+      "product_id": 6262,
       "product_name": null,
-      "software_version": null,
-      "timestamp": "2026-12-18T13:40:11+00:00",
-      "vendor_id": 5914,
-      "vendor_name": "LTF Technology LLC"
+      "software_version": 1,
+      "timestamp": "2026-12-19T12:58:08+00:00",
+      "vendor_id": 5892,
+      "vendor_name": "Smartinn Control Systems Trading LLC"
     }
   ],
+  "new_vendors": [],
   "stale_vendors": [],
   "updated_products": []
 }
