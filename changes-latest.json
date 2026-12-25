@@ -1,116 +1,98 @@
 {
-  "earlier_run_id": 216,
-  "earlier_started_at": "2026-12-23T14:40:17+00:00",
-  "later_run_id": 217,
-  "later_started_at": "2026-12-24T14:40:10+00:00",
+  "earlier_run_id": 217,
+  "earlier_started_at": "2026-12-24T14:40:10+00:00",
+  "later_run_id": 218,
+  "later_started_at": "2026-12-25T14:32:41+00:00",
   "new_products": [
     {
       "certification_type": "matter",
-      "product_id": 17622,
-      "product_name": "Wiser Hub 2nd Generation",
-      "software_version": 275459,
-      "timestamp": "2026-12-24T14:40:10+00:00",
-      "vendor_id": 4190,
-      "vendor_name": "Schneider Electric"
+      "product_id": 24593,
+      "product_name": null,
+      "software_version": 14,
+      "timestamp": "2026-12-25T14:32:41+00:00",
+      "vendor_id": 4107,
+      "vendor_name": "Signify"
     },
     {
       "certification_type": "matter",
-      "product_id": 17623,
-      "product_name": "Wiser Hub 2nd Generation",
-      "software_version": 275459,
-      "timestamp": "2026-12-24T14:40:10+00:00",
-      "vendor_id": 4190,
-      "vendor_name": "Schneider Electric"
+      "product_id": 24594,
+      "product_name": null,
+      "software_version": 14,
+      "timestamp": "2026-12-25T14:32:41+00:00",
+      "vendor_id": 4107,
+      "vendor_name": "Signify"
     },
     {
       "certification_type": "matter",
-      "product_id": 17624,
-      "product_name": "Wiser Hub 2nd Generation",
-      "software_version": 275459,
-      "timestamp": "2026-12-24T14:40:10+00:00",
-      "vendor_id": 4190,
-      "vendor_name": "Schneider Electric"
+      "product_id": 54,
+      "product_name": null,
+      "software_version": 100010100,
+      "timestamp": "2026-12-25T14:32:41+00:00",
+      "vendor_id": 5125,
+      "vendor_name": "Ecovacs"
     },
     {
       "certification_type": "matter",
-      "product_id": 17625,
-      "product_name": "Wiser Hub 2nd Generation",
-      "software_version": 275459,
-      "timestamp": "2026-12-24T14:40:10+00:00",
-      "vendor_id": 4190,
-      "vendor_name": "Schneider Electric"
+      "product_id": 55,
+      "product_name": null,
+      "software_version": 100010100,
+      "timestamp": "2026-12-25T14:32:41+00:00",
+      "vendor_id": 5125,
+      "vendor_name": "Ecovacs"
     },
     {
       "certification_type": "matter",
-      "product_id": 17629,
-      "product_name": "Wiser Hub 2nd Generation",
-      "software_version": 275459,
-      "timestamp": "2026-12-24T14:40:10+00:00",
-      "vendor_id": 4190,
-      "vendor_name": "Schneider Electric"
+      "product_id": 13056,
+      "product_name": null,
+      "software_version": 202609091,
+      "timestamp": "2026-12-25T14:32:41+00:00",
+      "vendor_id": 5732,
+      "vendor_name": "Utilitech"
     },
     {
       "certification_type": "matter",
-      "product_id": 17635,
-      "product_name": "Wiser Hub 2nd Generation",
-      "software_version": 275459,
-      "timestamp": "2026-12-24T14:40:10+00:00",
-      "vendor_id": 4190,
-      "vendor_name": "Schneider Electric"
+      "product_id": 13312,
+      "product_name": null,
+      "software_version": 202609091,
+      "timestamp": "2026-12-25T14:32:41+00:00",
+      "vendor_id": 5732,
+      "vendor_name": "Utilitech"
     },
     {
       "certification_type": "matter",
-      "product_id": 17636,
-      "product_name": "Wiser Hub 2nd Generation",
-      "software_version": 275459,
-      "timestamp": "2026-12-24T14:40:10+00:00",
-      "vendor_id": 4190,
-      "vendor_name": "Schneider Electric"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 17637,
-      "product_name": "Wiser Hub 2nd Generation",
-      "software_version": 275459,
-      "timestamp": "2026-12-24T14:40:10+00:00",
-      "vendor_id": 4190,
-      "vendor_name": "Schneider Electric"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 17638,
-      "product_name": "Wiser Hub 2nd Generation",
-      "software_version": 275459,
-      "timestamp": "2026-12-24T14:40:10+00:00",
-      "vendor_id": 4190,
-      "vendor_name": "Schneider Electric"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 17639,
-      "product_name": "Wiser Hub 2nd Generation",
-      "software_version": 275459,
-      "timestamp": "2026-12-24T14:40:10+00:00",
-      "vendor_id": 4190,
-      "vendor_name": "Schneider Electric"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 8234,
-      "product_name": "Wi-Fi Plug On/Off",
+      "product_id": 8192,
+      "product_name": null,
       "software_version": 10040000,
-      "timestamp": "2026-12-24T14:40:10+00:00",
-      "vendor_id": 4891,
-      "vendor_name": "Espressif Systems"
+      "timestamp": "2026-12-25T14:32:41+00:00",
+      "vendor_id": 5771,
+      "vendor_name": "Holiday Living"
     },
     {
       "certification_type": "matter",
-      "product_id": 5584,
-      "product_name": "Smart Lighting",
-      "software_version": 5,
-      "timestamp": "2026-12-24T14:40:10+00:00",
-      "vendor_id": 5886,
-      "vendor_name": "Shenzhen You Lai Mi Technology Co., Ltd."
+      "product_id": 8193,
+      "product_name": null,
+      "software_version": 10040000,
+      "timestamp": "2026-12-25T14:32:41+00:00",
+      "vendor_id": 5771,
+      "vendor_name": "Holiday Living"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 63492,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-25T14:32:41+00:00",
+      "vendor_id": 5797,
+      "vendor_name": "BENQ CORPORATION"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 8721,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-25T14:32:41+00:00",
+      "vendor_id": 5912,
+      "vendor_name": "NTT DOCOMO, INC."
     }
   ],
   "new_vendors": [
@@ -119,27 +101,27 @@
       "product_id": null,
       "product_name": null,
       "software_version": null,
-      "timestamp": "2026-12-24T14:40:10+00:00",
-      "vendor_id": 5917,
-      "vendor_name": "Weprotalk Technology (Hong Kong) Co., Limited"
+      "timestamp": "2026-12-25T14:32:41+00:00",
+      "vendor_id": 5918,
+      "vendor_name": "Fuse Bluejay Limited"
     },
     {
       "certification_type": null,
       "product_id": null,
       "product_name": null,
       "software_version": null,
-      "timestamp": "2026-12-24T14:40:10+00:00",
-      "vendor_id": 5919,
-      "vendor_name": "Copeland LP"
+      "timestamp": "2026-12-25T14:32:41+00:00",
+      "vendor_id": 5921,
+      "vendor_name": "Haique (Shenzhen) Industrial Co., Ltd."
     },
     {
       "certification_type": null,
       "product_id": null,
       "product_name": null,
       "software_version": null,
-      "timestamp": "2026-12-24T14:40:10+00:00",
-      "vendor_id": 5920,
-      "vendor_name": "Changyou Technology (ZheJiang) Co., Ltd."
+      "timestamp": "2026-12-25T14:32:41+00:00",
+      "vendor_id": 5922,
+      "vendor_name": "1stshine Industrial Company Limited"
     }
   ],
   "stale_vendors": [],
