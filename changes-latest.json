@@ -1,129 +1,20 @@
 {
-  "earlier_run_id": 217,
-  "earlier_started_at": "2026-12-24T14:40:10+00:00",
-  "later_run_id": 218,
-  "later_started_at": "2026-12-25T14:32:41+00:00",
+  "earlier_run_id": 218,
+  "earlier_started_at": "2026-12-25T14:32:41+00:00",
+  "later_run_id": 219,
+  "later_started_at": "2026-12-26T13:58:24+00:00",
   "new_products": [
     {
       "certification_type": "matter",
-      "product_id": 24593,
+      "product_id": 1,
       "product_name": null,
-      "software_version": 14,
-      "timestamp": "2026-12-25T14:32:41+00:00",
-      "vendor_id": 4107,
-      "vendor_name": "Signify"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 24594,
-      "product_name": null,
-      "software_version": 14,
-      "timestamp": "2026-12-25T14:32:41+00:00",
-      "vendor_id": 4107,
-      "vendor_name": "Signify"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 54,
-      "product_name": null,
-      "software_version": 100010100,
-      "timestamp": "2026-12-25T14:32:41+00:00",
-      "vendor_id": 5125,
-      "vendor_name": "Ecovacs"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 55,
-      "product_name": null,
-      "software_version": 100010100,
-      "timestamp": "2026-12-25T14:32:41+00:00",
-      "vendor_id": 5125,
-      "vendor_name": "Ecovacs"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 13056,
-      "product_name": null,
-      "software_version": 202609091,
-      "timestamp": "2026-12-25T14:32:41+00:00",
-      "vendor_id": 5732,
-      "vendor_name": "Utilitech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 13312,
-      "product_name": null,
-      "software_version": 202609091,
-      "timestamp": "2026-12-25T14:32:41+00:00",
-      "vendor_id": 5732,
-      "vendor_name": "Utilitech"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 8192,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-25T14:32:41+00:00",
-      "vendor_id": 5771,
-      "vendor_name": "Holiday Living"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 8193,
-      "product_name": null,
-      "software_version": 10040000,
-      "timestamp": "2026-12-25T14:32:41+00:00",
-      "vendor_id": 5771,
-      "vendor_name": "Holiday Living"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 63492,
-      "product_name": null,
-      "software_version": 1,
-      "timestamp": "2026-12-25T14:32:41+00:00",
-      "vendor_id": 5797,
-      "vendor_name": "BENQ CORPORATION"
-    },
-    {
-      "certification_type": "matter",
-      "product_id": 8721,
-      "product_name": null,
-      "software_version": 1,
-      "timestamp": "2026-12-25T14:32:41+00:00",
-      "vendor_id": 5912,
-      "vendor_name": "NTT DOCOMO, INC."
+      "software_version": 10403,
+      "timestamp": "2026-12-26T13:58:24+00:00",
+      "vendor_id": 5861,
+      "vendor_name": "Cheil Electric Co., Ltd."
     }
   ],
-  "new_vendors": [
-    {
-      "certification_type": null,
-      "product_id": null,
-      "product_name": null,
-      "software_version": null,
-      "timestamp": "2026-12-25T14:32:41+00:00",
-      "vendor_id": 5918,
-      "vendor_name": "Fuse Bluejay Limited"
-    },
-    {
-      "certification_type": null,
-      "product_id": null,
-      "product_name": null,
-      "software_version": null,
-      "timestamp": "2026-12-25T14:32:41+00:00",
-      "vendor_id": 5921,
-      "vendor_name": "Haique (Shenzhen) Industrial Co., Ltd."
-    },
-    {
-      "certification_type": null,
-      "product_id": null,
-      "product_name": null,
-      "software_version": null,
-      "timestamp": "2026-12-25T14:32:41+00:00",
-      "vendor_id": 5922,
-      "vendor_name": "1stshine Industrial Company Limited"
-    }
-  ],
+  "new_vendors": [],
   "stale_vendors": [],
   "updated_products": []
 }
