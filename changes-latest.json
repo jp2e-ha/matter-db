@@ -1,8 +1,8 @@
 {
-  "earlier_run_id": 220,
-  "earlier_started_at": "2026-12-27T14:15:25+00:00",
-  "later_run_id": 221,
-  "later_started_at": "2026-12-28T17:31:03+00:00",
+  "earlier_run_id": 221,
+  "earlier_started_at": "2026-12-28T17:31:03+00:00",
+  "later_run_id": 222,
+  "later_started_at": "2026-12-29T15:38:09+00:00",
   "new_products": [],
   "new_vendors": [],
   "stale_vendors": [],
