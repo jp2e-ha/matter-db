@@ -1,9 +1,442 @@
 {
-  "earlier_run_id": 222,
-  "earlier_started_at": "2026-12-29T15:38:09+00:00",
-  "later_run_id": 223,
-  "later_started_at": "2026-12-30T14:53:55+00:00",
-  "new_products": [],
+  "earlier_run_id": 223,
+  "earlier_started_at": "2026-12-30T14:53:55+00:00",
+  "later_run_id": 224,
+  "later_started_at": "2026-12-31T15:05:32+00:00",
+  "new_products": [
+    {
+      "certification_type": "matter",
+      "product_id": 23,
+      "product_name": "Anker MindBase",
+      "software_version": 67305473,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5427,
+      "vendor_name": "Anker Innovations  Technology Co., Ltd"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 29,
+      "product_name": "Anker eufy Smart Lock E38",
+      "software_version": 2,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5427,
+      "vendor_name": "Anker Innovations  Technology Co., Ltd"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 31,
+      "product_name": "Anker eufy Smart Lock E38 with Video Display",
+      "software_version": 2,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5427,
+      "vendor_name": "Anker Innovations  Technology Co., Ltd"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 36,
+      "product_name": "eufy Network Video Recorder S4",
+      "software_version": 67305473,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5427,
+      "vendor_name": "Anker Innovations  Technology Co., Ltd"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 37,
+      "product_name": "eufy Network Video Recorder E50",
+      "software_version": 67305473,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5427,
+      "vendor_name": "Anker Innovations  Technology Co., Ltd"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 38,
+      "product_name": "eufy HomeBase Professional S1",
+      "software_version": 67305473,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5427,
+      "vendor_name": "Anker Innovations  Technology Co., Ltd"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 39,
+      "product_name": "eufy HomeBase Mini",
+      "software_version": 67305473,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5427,
+      "vendor_name": "Anker Innovations  Technology Co., Ltd"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 40,
+      "product_name": "eufy Homebase S380",
+      "software_version": 67305473,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5427,
+      "vendor_name": "Anker Innovations  Technology Co., Ltd"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 41,
+      "product_name": "Anker MindBase 2",
+      "software_version": 67305473,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5427,
+      "vendor_name": "Anker Innovations  Technology Co., Ltd"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 42,
+      "product_name": "Anker eufy Smart Security Panel",
+      "software_version": 67305473,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5427,
+      "vendor_name": "Anker Innovations  Technology Co., Ltd"
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 8721,
+      "product_name": null,
+      "software_version": 1,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5706,
+      "vendor_name": "AM Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 40961,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 40962,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 40963,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 40964,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 40965,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 40966,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 40967,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 40968,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 40969,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 40976,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 40977,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 40978,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 40979,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 40980,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 40981,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 40982,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 40983,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 40984,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 40985,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 40992,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 40993,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 40994,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 40995,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 40996,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 40997,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 40998,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 40999,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 41000,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 41001,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 41008,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 41009,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 41010,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 41011,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 41012,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 41013,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 41014,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    },
+    {
+      "certification_type": "matter",
+      "product_id": 41015,
+      "product_name": null,
+      "software_version": 12,
+      "timestamp": "2026-12-31T15:05:32+00:00",
+      "vendor_id": 5713,
+      "vendor_name": "Jiangsu Jingchuang Electronics Co., Ltd."
+    }
+  ],
   "new_vendors": [],
   "stale_vendors": [],
   "updated_products": []
