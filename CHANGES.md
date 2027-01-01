@@ -1,42 +1,30 @@
 # matter-db sync diff
 
-Comparing **run 223** (`2026-12-30T14:53:55+00:00`) to **run 224** (`2026-12-31T15:05:32+00:00`).
+Comparing **run 224** (`2026-12-31T15:05:32+00:00`) to **run 225** (`2027-01-01T15:38:11+00:00`).
 
-**Summary:** +48 products, ~0 updated, +0 vendors, ~0 stale
+**Summary:** +10 products, ~0 updated, +0 vendors, ~0 stale
 
 | change | count |
 |---|---:|
-| new products | 48 |
+| new products | 10 |
 | updated products | 0 |
 | new vendors | 0 |
 | stale vendors | 0 |
 
-## New products (48)
+## New products (10)
 
 | vendor | product | sw_version | cert_type | timestamp |
 |---|---|---:|---|---|
-| Anker Innovations  Technology Co., Ltd | Anker MindBase | 67305473 | matter | 2026-12-31T15:05:32+00:00 |
-| Anker Innovations  Technology Co., Ltd | Anker eufy Smart Lock E38 | 2 | matter | 2026-12-31T15:05:32+00:00 |
-| Anker Innovations  Technology Co., Ltd | Anker eufy Smart Lock E38 with Video Display | 2 | matter | 2026-12-31T15:05:32+00:00 |
-| Anker Innovations  Technology Co., Ltd | eufy Network Video Recorder S4 | 67305473 | matter | 2026-12-31T15:05:32+00:00 |
-| Anker Innovations  Technology Co., Ltd | eufy Network Video Recorder E50 | 67305473 | matter | 2026-12-31T15:05:32+00:00 |
-| Anker Innovations  Technology Co., Ltd | eufy HomeBase Professional S1 | 67305473 | matter | 2026-12-31T15:05:32+00:00 |
-| Anker Innovations  Technology Co., Ltd | eufy HomeBase Mini | 67305473 | matter | 2026-12-31T15:05:32+00:00 |
-| Anker Innovations  Technology Co., Ltd | eufy Homebase S380 | 67305473 | matter | 2026-12-31T15:05:32+00:00 |
-| Anker Innovations  Technology Co., Ltd | Anker MindBase 2 | 67305473 | matter | 2026-12-31T15:05:32+00:00 |
-| Anker Innovations  Technology Co., Ltd | Anker eufy Smart Security Panel | 67305473 | matter | 2026-12-31T15:05:32+00:00 |
-| AM Co., Ltd. | 5706/8721 | 1 | matter | 2026-12-31T15:05:32+00:00 |
-| Jiangsu Jingchuang Electronics Co., Ltd. | 5713/40961 | 12 | matter | 2026-12-31T15:05:32+00:00 |
-| Jiangsu Jingchuang Electronics Co., Ltd. | 5713/40962 | 12 | matter | 2026-12-31T15:05:32+00:00 |
-| Jiangsu Jingchuang Electronics Co., Ltd. | 5713/40963 | 12 | matter | 2026-12-31T15:05:32+00:00 |
-| Jiangsu Jingchuang Electronics Co., Ltd. | 5713/40964 | 12 | matter | 2026-12-31T15:05:32+00:00 |
-| Jiangsu Jingchuang Electronics Co., Ltd. | 5713/40965 | 12 | matter | 2026-12-31T15:05:32+00:00 |
-| Jiangsu Jingchuang Electronics Co., Ltd. | 5713/40966 | 12 | matter | 2026-12-31T15:05:32+00:00 |
-| Jiangsu Jingchuang Electronics Co., Ltd. | 5713/40967 | 12 | matter | 2026-12-31T15:05:32+00:00 |
-| Jiangsu Jingchuang Electronics Co., Ltd. | 5713/40968 | 12 | matter | 2026-12-31T15:05:32+00:00 |
-| Jiangsu Jingchuang Electronics Co., Ltd. | 5713/40969 | 12 | matter | 2026-12-31T15:05:32+00:00 |
-
-_…and 28 more (showing first 20)._
+| Nanoleaf | 4442/74 | 6000006 | matter | 2027-01-01T15:38:11+00:00 |
+| IKEA of Sweden | BILRESA scroll wheel | 16842754 | matter | 2027-01-01T15:38:11+00:00 |
+| IKEA of Sweden | LILJEBAGGE radiator thermostat | 16842752 | matter | 2027-01-01T15:38:11+00:00 |
+| IKEA of Sweden | 4476/22528 | 16842772 | matter | 2027-01-01T15:38:11+00:00 |
+| IKEA of Sweden | 4476/22529 | 16842772 | matter | 2027-01-01T15:38:11+00:00 |
+| Kaadas | Veise Smart lock | 176 | matter | 2027-01-01T15:38:11+00:00 |
+| Changhong Network | 4746/4101 | 234 | matter | 2027-01-01T15:38:11+00:00 |
+| Govee | 4999/5793 | 30 | matter | 2027-01-01T15:38:11+00:00 |
+| ThirdReality | Smart Color Bulb  LW20 | 1 | matter | 2027-01-01T15:38:11+00:00 |
+| Global Link Distribution, Corp. | Ultra Pro G3 | 262208 | matter | 2027-01-01T15:38:11+00:00 |
 
 ## Updated products (0)
 
